@@ -1,0 +1,11 @@
+[project]
+name = "xcodebuild-anatomy-bench"
+version = "0.1.0"
+description = "Apple-only reproducible benchmark suite dissecting xcodebuild no-op overhead, cross-worktree cache reuse, concurrency scaling, edit-to-pixel latency, and real OSS PR replays."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.unittest]
+start-directory = "tests"

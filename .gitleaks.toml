@@ -1,0 +1,9 @@
+title = "xcodebuild-anatomy-bench gitleaks config"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "SHA-256 provenance hash of decode_cas_keys.py (key name contains 'keys')"
+paths = ['''^results/m6-xcode27\.2/.+\.json$''']
+regexes = ['''"decode_cas_keys\.py": "[0-9a-f]{64}"''']

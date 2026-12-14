@@ -1,0 +1,4500 @@
+{
+  "experiment": "N5_real_oss_pr_replay",
+  "provenance": {
+    "presets_file": "presets.json",
+    "presets_sha256": "c9028ee0fa3f94f8f98ed176739dc8ed1d1840ff5839201d872192541fde8fa9",
+    "script_sha256": {
+      "bench_common.py": "78c9263c3e10aabfc036d43f614bfc9910e22334a4ce78c08988ce78856cef59",
+      "bench_n1_noop.py": "f149cf5a56a5ac72b360426ebb2a8664fcb79b3506fd00415a54a234d0348bb5",
+      "bench_n2_worktree_ladder.py": "9f0bcb2c53825ffc1c868839b96c5e15debfb746689eaa014176e3306615d98e",
+      "bench_n3_concurrency.py": "ed13b7ca6111e5a9f9a376da633363f8cba776f54e6d25aa04830402a50b5b2f",
+      "bench_n4_edit_to_pixel.py": "bd0fb6cacc072d397dbad1c214baba89b3732b98d577e819a51ab1274674421e",
+      "bench_n5_real_prs.py": "669659a57c09e8f03bfe33c3c0e9cc9e77b98b87f6302a588bbda5d06e4257ea",
+      "bench_n6_agent_workload.py": "dd059f0c3fa0e84e915095d376a4c59eddf463c420ac71bb1905efea10e2d154",
+      "bench_n6_sim_ram_wall.py": "f4b1666658361eeb919f92d1cd31affadcb00b4abc5abf9b0652d878a00941b1",
+      "decode_cas_keys.py": "7a219500d434586aee06dbc7b84afe6539bf16229efdcf0b1197d72814ca39e3",
+      "run_all.py": "47c02c997902ed1a4e13f7b32705f5833ccc6c6e073aa7dede92818b6d9cc999",
+      "summarize.py": "1f08008feb9dc0e3dafa11bdc4b9f4cbd1b258513f5af142ea8422af4cd7e39e"
+    },
+    "data_sha256": {
+      "presets.json": "c9028ee0fa3f94f8f98ed176739dc8ed1d1840ff5839201d872192541fde8fa9",
+      "presets_wide_n1.json": "6476b0baeac6159759836e99219fe7d8fa2f973bdac4d5dbae8dc34c0a71a9fb",
+      "real_prs.json": "6132821ca279754840604aa093298abb97ca47c9d0b95e4b48d5a1c754e43955"
+    },
+    "xcloom_sha256": "5de208eee84a36f05c38115b01e3b040e5f974a6f79ea87b54bca2aadde74758",
+    "xcode_select_path": "/Applications/Xcode-27.2.app/Contents/Developer",
+    "git_head": null
+  },
+  "host": {
+    "timestamp_utc": "2026-12-11T19:25:14Z",
+    "macos_product_version": "27.2.1",
+    "macos_build_version": "26B131",
+    "hw_model": "Mac18,5",
+    "machine": "arm64",
+    "cpu_brand": "Apple M6",
+    "logical_cpus": 12,
+    "super_cores": 2,
+    "perf_cores": 4,
+    "eff_cores": 6,
+    "perf_tiers": [
+      {
+        "level": 0,
+        "name": "Super",
+        "cores": 2
+      },
+      {
+        "level": 1,
+        "name": "Performance",
+        "cores": 4
+      },
+      {
+        "level": 2,
+        "name": "Efficiency",
+        "cores": 6
+      }
+    ],
+    "memory_gib": 32.0,
+    "xcodebuild_version": "Xcode 27.2 / Build version 27B52",
+    "swift_version": "swift-driver version: 1.168.6 Apple Swift version 6.4.2 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)",
+    "git_version": "git version 2.56.1",
+    "load_avg_at_start": [
+      16.71,
+      15.1,
+      12.84
+    ],
+    "fseventsd": {
+      "pid": 103,
+      "cpu_pct": 1.3,
+      "rss_mib": 16.9
+    },
+    "thermal": {
+      "nominal": true,
+      "cpu_speed_limit": null,
+      "raw": "Note: No thermal warning level has been recorded | Note: No performance warning level has been recorded | Note: No CPU power status has been recorded"
+    },
+    "power_mode": {
+      "low_power_mode": false
+    },
+    "xcloom_version": "xcloom 0.12.2",
+    "xcloom_sha256": "5de208eee84a36f05c38115b01e3b040e5f974a6f79ea87b54bca2aadde74758"
+  },
+  "rounds": 3,
+  "prs": {
+    "icecubes_pr2508_ui_view": {
+      "pr": {
+        "id": "icecubes_pr2508_ui_view",
+        "preset": "icecubes",
+        "repo": "https://github.com/Dimillian/IceCubesApp",
+        "pr_number": 2508,
+        "title": "Fix configured tab order in compact layouts",
+        "category": "app_ui_single_file",
+        "base_sha": "2ad6e689128d823b87e3c80d451589801d28c1f2",
+        "merge_sha": "26a86b6e2b4b1bc06b032e7023c6c0a2146c3cc8",
+        "use_github_patch": true,
+        "broken_paths": null,
+        "measure_roundtrip": true
+      },
+      "error": "Command '['git', '-c', 'core.hooksPath=/dev/null', '-c', 'core.fsmonitor=false', '-c', 'core.sshCommand=false', 'fetch', '--quiet', '--depth', '2', 'https://github.com/Dimillian/IceCubesApp', '26a86b6e2b4b1bc06b032e7023c6c0a2146c3cc8']' returned non-zero exit status 128."
+    },
+    "icecubes_pr2503_xcstrings": {
+      "pr": {
+        "id": "icecubes_pr2503_xcstrings",
+        "preset": "icecubes",
+        "repo": "https://github.com/Dimillian/IceCubesApp",
+        "pr_number": 2503,
+        "title": "Fix two translations that lost their %@ placeholder (pl, ca)",
+        "category": "localization_xcstrings_only",
+        "base_sha": "9efcb16e720f337a401cf61c8e300dd043368282",
+        "merge_sha": "6d6b954f83c6c6d3555a437125ecbd8e17ea6baa",
+        "use_github_patch": true,
+        "broken_paths": null,
+        "measure_roundtrip": true
+      },
+      "error": "PR icecubes_pr2503_xcstrings base_sha mismatch: pinned base_sha=9efcb16e720f337a401cf61c8e300dd043368282 != merge^1=5b52eb97f5b3994dc85fedbf8bdb187a8cefb6a6"
+    },
+    "icecubes_pr2514_cross_pkg_test": {
+      "pr": {
+        "id": "icecubes_pr2514_cross_pkg_test",
+        "preset": "icecubes",
+        "repo": "https://github.com/Dimillian/IceCubesApp",
+        "pr_number": 2514,
+        "title": "Use the next-page cursor for blocked and muted accounts",
+        "category": "cross_spm_package_and_test",
+        "base_sha": "f2ec6c1ce533d43647a1e559a40cc29f721be422",
+        "merge_sha": "ddadbfc8da3af1e83f0be35b090c870fa64daf5c",
+        "use_github_patch": true,
+        "broken_paths": null,
+        "measure_roundtrip": true
+      },
+      "resolved_base_sha": "f2ec6c1ce533d43647a1e559a40cc29f721be422",
+      "resolved_merge_sha": "ddadbfc8da3af1e83f0be35b090c870fa64daf5c",
+      "diff_shortstat": "3 files changed, 44 insertions(+), 6 deletions(-)",
+      "changed_files_count": 3,
+      "changed_files": [
+        "Packages/Account/Sources/Account/AccountsList/AccountsListViewModel.swift",
+        "Packages/NetworkClient/Sources/NetworkClient/Endpoint/Accounts.swift",
+        "Packages/NetworkClient/Tests/NetworkClientTests/AccountsPaginationTests.swift"
+      ],
+      "modes": {
+        "xcodebuild_default": {
+          "warm_base_s": 39.096,
+          "first_apply_wall_s": 10.056,
+          "repeat_apply_wall_s": {
+            "n": 2,
+            "median": 9.384,
+            "min": 9.369,
+            "max": 9.399,
+            "p90": 9.399,
+            "p95": 9.399,
+            "p95_is_max": true,
+            "iqr": 0.0,
+            "ci95_low": 9.369,
+            "ci95_high": 9.399,
+            "mean": 9.384
+          },
+          "apply_wall_s": {
+            "n": 3,
+            "median": 9.399,
+            "min": 9.369,
+            "max": 10.056,
+            "p90": 10.056,
+            "p95": 10.056,
+            "p95_is_max": true,
+            "iqr": 0.03,
+            "ci95_low": 9.369,
+            "ci95_high": 10.056,
+            "mean": 9.608
+          },
+          "apply_tasks_median": 121.0,
+          "apply_task_sum_s": {
+            "n": 3,
+            "median": 24.548,
+            "min": 24.331,
+            "max": 24.698,
+            "p90": 24.698,
+            "p95": 24.698,
+            "p95_is_max": true,
+            "iqr": 0.217,
+            "ci95_low": 24.331,
+            "ci95_high": 24.698,
+            "mean": 24.526
+          },
+          "revert_wall_s": {
+            "n": 3,
+            "median": 9.461,
+            "min": 9.419,
+            "max": 16.071,
+            "p90": 16.071,
+            "p95": 16.071,
+            "p95_is_max": true,
+            "iqr": 0.042,
+            "ci95_low": 9.419,
+            "ci95_high": 16.071,
+            "mean": 11.65
+          },
+          "revert_tasks_median": 121.0,
+          "broken_compile_error": null,
+          "apply_runs": [
+            {
+              "rc": 0,
+              "wall_s": 10.056,
+              "cpu_user_s": 27.881,
+              "cpu_sys_s": 6.955,
+              "load_before": 4.14,
+              "load_after": 3.96,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "milestones": {
+                "t_cli_invocation": 0.287,
+                "t_resolve_pkg": 0.434,
+                "t_prebuild_pkg": 1.045,
+                "t_prepare_pkg": 1.635,
+                "t_build_request": 1.636,
+                "t_build_desc": 2.165,
+                "t_clang_stat_cache": 2.913,
+                "t_first_task": 2.537,
+                "t_first_error": null,
+                "t_timing_summary": 10.006,
+                "t_succeeded": 10.016
+              },
+              "phases": {
+                "cli_startup_s": 0.287,
+                "project_and_pkg_graph_s": 1.348,
+                "build_description_s": 0.902,
+                "task_execution_wall_s": 7.469,
+                "teardown_s": 0.049,
+                "clang_stat_cache_wall_s": 0.098
+              },
+              "pre_task_wall_s": 2.537,
+              "non_task_overhead_s": null,
+              "summary_task_count": 133,
+              "summary_task_sum_s": 24.331,
+              "exec_task_count": 172,
+              "cache_hits": 0,
+              "cache_misses": 0,
+              "cacheable_total": 0,
+              "uncached_task_s": 24.331,
+              "swift_compile_queries": 26,
+              "compiled_swift_files_count": 26,
+              "compiled_swift_files_sample": [
+                "AboutView.swift",
+                "AccountDetailMediaGridView.swift",
+                "AccountDetailView.swift",
+                "AccountStatusesListView.swift",
+                "AccountWidget.swift",
+                "Accounts.swift",
+                "AccountsListViewModel.swift",
+                "AddAccountsView.swift",
+                "AppAccountViewModel.swift",
+                "BoostsTab.swift",
+                "CurrentAccount.swift",
+                "EditAccountViewModel.swift",
+                "EditRelationshipNoteView.swift",
+                "ExploreView.swift",
+                "FavoritesTab.swift",
+                "FollowButton.swift",
+                "ListAddAccountViewModel.swift",
+                "ListEditViewModel.swift",
+                "MediaTab.swift",
+                "RepliesTab.swift"
+              ],
+              "tasks_by_type": {
+                "SwiftCompile": {
+                  "count": 26,
+                  "seconds": 9.612
+                },
+                "SwiftDriver": {
+                  "count": 17,
+                  "seconds": 7.082
+                },
+                "SwiftEmitModule": {
+                  "count": 10,
+                  "seconds": 3.82
+                },
+                "Ld": {
+                  "count": 18,
+                  "seconds": 1.511
+                },
+                "ValidateEmbeddedBinary": {
+                  "count": 4,
+                  "seconds": 1.456
+                },
+                "ExtractAppIntentsMetadata": {
+                  "count": 13,
+                  "seconds": 0.616
+                },
+                "Copy": {
+                  "count": 29,
+                  "seconds": 0.099
+                },
+                "ProcessInfoPlistFile": {
+                  "count": 10,
+                  "seconds": 0.047
+                },
+                "CopySwiftLibs": {
+                  "count": 1,
+                  "seconds": 0.046
+                },
+                "ConstructStubExecutorLinkFileList": {
+                  "count": 5,
+                  "seconds": 0.042
+                }
+              },
+              "discarded_contaminated_attempts": 0,
+              "discarded_durations_s": [],
+              "idle_waited_s": 74.89,
+              "idle_gate": {
+                "load_1m": 4.14,
+                "load_5m": 11.17,
+                "load_15m": 11.6,
+                "cpu_busy_pct": 1.32,
+                "thermal_nominal": true,
+                "thermal_speed_limit": null,
+                "waited_s": 74.89,
+                "competing_count": 0,
+                "top_foreign_procs": [
+                  {
+                    "pid": 171,
+                    "comm": "WindowServer",
+                    "cpu_pct": 1.3,
+                    "rss_mib": 72.8
+                  }
+                ],
+                "power_mode": {
+                  "low_power_mode": false
+                }
+              }
+            },
+            {
+              "rc": 0,
+              "wall_s": 9.399,
+              "cpu_user_s": 26.058,
+              "cpu_sys_s": 6.782,
+              "load_before": 3.16,
+              "load_after": 3.22,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "milestones": {
+                "t_cli_invocation": 0.287,
+                "t_resolve_pkg": 0.433,
+                "t_prebuild_pkg": 1.043,
+                "t_prepare_pkg": 1.627,
+                "t_build_request": 1.628,
+                "t_build_desc": 2.16,
+                "t_clang_stat_cache": 2.243,
+                "t_first_task": 2.332,
+                "t_first_error": null,
+                "t_timing_summary": 9.358,
+                "t_succeeded": 9.367
+              },
+              "phases": {
+                "cli_startup_s": 0.287,
+                "project_and_pkg_graph_s": 1.34,
+                "build_description_s": 0.615,
+                "task_execution_wall_s": 7.115,
+                "teardown_s": 0.041,
+                "clang_stat_cache_wall_s": 0.083
+              },
+              "pre_task_wall_s": 2.243,
+              "non_task_overhead_s": null,
+              "summary_task_count": 121,
+              "summary_task_sum_s": 24.698,
+              "exec_task_count": 160,
+              "cache_hits": 0,
+              "cache_misses": 0,
+              "cacheable_total": 0,
+              "uncached_task_s": 24.698,
+              "swift_compile_queries": 26,
+              "compiled_swift_files_count": 26,
+              "compiled_swift_files_sample": [
+                "AboutView.swift",
+                "AccountDetailMediaGridView.swift",
+                "AccountDetailView.swift",
+                "AccountStatusesListView.swift",
+                "AccountWidget.swift",
+                "Accounts.swift",
+                "AccountsListViewModel.swift",
+                "AddAccountsView.swift",
+                "AppAccountViewModel.swift",
+                "BoostsTab.swift",
+                "CurrentAccount.swift",
+                "EditAccountViewModel.swift",
+                "EditRelationshipNoteView.swift",
+                "ExploreView.swift",
+                "FavoritesTab.swift",
+                "FollowButton.swift",
+                "ListAddAccountViewModel.swift",
+                "ListEditViewModel.swift",
+                "MediaTab.swift",
+                "RepliesTab.swift"
+              ],
+              "tasks_by_type": {
+                "SwiftCompile": {
+                  "count": 26,
+                  "seconds": 9.675
+                },
+                "SwiftDriver": {
+                  "count": 17,
+                  "seconds": 7.239
+                },
+                "SwiftEmitModule": {
+                  "count": 10,
+                  "seconds": 3.908
+                },
+                "Ld": {
+                  "count": 18,
+                  "seconds": 1.577
+                },
+                "ValidateEmbeddedBinary": {
+                  "count": 4,
+                  "seconds": 1.437
+                },
+                "ExtractAppIntentsMetadata": {
+                  "count": 13,
+                  "seconds": 0.627
+                },
+                "Copy": {
+                  "count": 17,
+                  "seconds": 0.087
+                },
+                "ProcessInfoPlistFile": {
+                  "count": 10,
+                  "seconds": 0.062
+                },
+                "CopySwiftLibs": {
+                  "count": 1,
+                  "seconds": 0.046
+                },
+                "ConstructStubExecutorLinkFileList": {
+                  "count": 5,
+                  "seconds": 0.04
+                }
+              },
+              "discarded_contaminated_attempts": 0,
+              "discarded_durations_s": [],
+              "idle_waited_s": 12.79,
+              "idle_gate": {
+                "load_1m": 3.16,
+                "load_5m": 9.18,
+                "load_15m": 10.8,
+                "cpu_busy_pct": 0.93,
+                "thermal_nominal": true,
+                "thermal_speed_limit": null,
+                "waited_s": 12.79,
+                "competing_count": 0,
+                "top_foreign_procs": [
+                  {
+                    "pid": 171,
+                    "comm": "WindowServer",
+                    "cpu_pct": 1.2,
+                    "rss_mib": 72.9
+                  }
+                ],
+                "power_mode": {
+                  "low_power_mode": false
+                }
+              }
+            },
+            {
+              "rc": 0,
+              "wall_s": 9.369,
+              "cpu_user_s": 26.154,
+              "cpu_sys_s": 6.747,
+              "load_before": 2.93,
+              "load_after": 2.95,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "milestones": {
+                "t_cli_invocation": 0.289,
+                "t_resolve_pkg": 0.433,
+                "t_prebuild_pkg": 1.048,
+                "t_prepare_pkg": 1.634,
+                "t_build_request": 1.635,
+                "t_build_desc": 2.167,
+                "t_clang_stat_cache": 2.236,
+                "t_first_task": 2.32,
+                "t_first_error": null,
+                "t_timing_summary": 9.328,
+                "t_succeeded": 9.337
+              },
+              "phases": {
+                "cli_startup_s": 0.289,
+                "project_and_pkg_graph_s": 1.344,
+                "build_description_s": 0.602,
+                "task_execution_wall_s": 7.092,
+                "teardown_s": 0.041,
+                "clang_stat_cache_wall_s": 0.078
+              },
+              "pre_task_wall_s": 2.236,
+              "non_task_overhead_s": null,
+              "summary_task_count": 121,
+              "summary_task_sum_s": 24.548,
+              "exec_task_count": 160,
+              "cache_hits": 0,
+              "cache_misses": 0,
+              "cacheable_total": 0,
+              "uncached_task_s": 24.548,
+              "swift_compile_queries": 26,
+              "compiled_swift_files_count": 26,
+              "compiled_swift_files_sample": [
+                "AboutView.swift",
+                "AccountDetailMediaGridView.swift",
+                "AccountDetailView.swift",
+                "AccountStatusesListView.swift",
+                "AccountWidget.swift",
+                "Accounts.swift",
+                "AccountsListViewModel.swift",
+                "AddAccountsView.swift",
+                "AppAccountViewModel.swift",
+                "BoostsTab.swift",
+                "CurrentAccount.swift",
+                "EditAccountViewModel.swift",
+                "EditRelationshipNoteView.swift",
+                "ExploreView.swift",
+                "FavoritesTab.swift",
+                "FollowButton.swift",
+                "ListAddAccountViewModel.swift",
+                "ListEditViewModel.swift",
+                "MediaTab.swift",
+                "RepliesTab.swift"
+              ],
+              "tasks_by_type": {
+                "SwiftCompile": {
+                  "count": 26,
+                  "seconds": 9.624
+                },
+                "SwiftDriver": {
+                  "count": 17,
+                  "seconds": 7.101
+                },
+                "SwiftEmitModule": {
+                  "count": 10,
+                  "seconds": 3.926
+                },
+                "Ld": {
+                  "count": 18,
+                  "seconds": 1.62
+                },
+                "ValidateEmbeddedBinary": {
+                  "count": 4,
+                  "seconds": 1.432
+                },
+                "ExtractAppIntentsMetadata": {
+                  "count": 13,
+                  "seconds": 0.628
+                },
+                "Copy": {
+                  "count": 17,
+                  "seconds": 0.085
+                },
+                "CopySwiftLibs": {
+                  "count": 1,
+                  "seconds": 0.048
+                },
+                "ProcessInfoPlistFile": {
+                  "count": 10,
+                  "seconds": 0.045
+                },
+                "ConstructStubExecutorLinkFileList": {
+                  "count": 5,
+                  "seconds": 0.039
+                }
+              },
+              "discarded_contaminated_attempts": 0,
+              "discarded_durations_s": [],
+              "idle_waited_s": 12.79,
+              "idle_gate": {
+                "load_1m": 2.93,
+                "load_5m": 8.2,
+                "load_15m": 10.34,
+                "cpu_busy_pct": 0.78,
+                "thermal_nominal": true,
+                "thermal_speed_limit": null,
+                "waited_s": 12.79,
+                "competing_count": 0,
+                "top_foreign_procs": [
+                  {
+                    "pid": 171,
+                    "comm": "WindowServer",
+                    "cpu_pct": 1.3,
+                    "rss_mib": 72.9
+                  }
+                ],
+                "power_mode": {
+                  "low_power_mode": false
+                }
+              }
+            }
+          ],
+          "revert_runs": [
+            {
+              "rc": 0,
+              "wall_s": 16.071,
+              "cpu_user_s": 26.786,
+              "cpu_sys_s": 7.03,
+              "load_before": 3.06,
+              "load_after": 3.41,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "milestones": {
+                "t_cli_invocation": 0.289,
+                "t_resolve_pkg": 0.437,
+                "t_prebuild_pkg": 1.059,
+                "t_prepare_pkg": 1.68,
+                "t_build_request": 1.681,
+                "t_build_desc": 2.219,
+                "t_clang_stat_cache": 2.323,
+                "t_first_task": 2.477,
+                "t_first_error": null,
+                "t_timing_summary": 16.029,
+                "t_succeeded": 16.039
+              },
+              "phases": {
+                "cli_startup_s": 0.289,
+                "project_and_pkg_graph_s": 1.391,
+                "build_description_s": 0.643,
+                "task_execution_wall_s": 13.707,
+                "teardown_s": 0.041,
+                "clang_stat_cache_wall_s": 0.138
+              },
+              "pre_task_wall_s": 2.323,
+              "non_task_overhead_s": null,
+              "summary_task_count": 141,
+              "summary_task_sum_s": 34.299,
+              "exec_task_count": 180,
+              "cache_hits": 0,
+              "cache_misses": 0,
+              "cacheable_total": 0,
+              "uncached_task_s": 34.299,
+              "swift_compile_queries": 26,
+              "compiled_swift_files_count": 26,
+              "compiled_swift_files_sample": [
+                "AboutView.swift",
+                "AccountDetailMediaGridView.swift",
+                "AccountDetailView.swift",
+                "AccountStatusesListView.swift",
+                "AccountWidget.swift",
+                "Accounts.swift",
+                "AccountsListViewModel.swift",
+                "AddAccountsView.swift",
+                "AppAccountViewModel.swift",
+                "BoostsTab.swift",
+                "CurrentAccount.swift",
+                "EditAccountViewModel.swift",
+                "EditRelationshipNoteView.swift",
+                "ExploreView.swift",
+                "FavoritesTab.swift",
+                "FollowButton.swift",
+                "ListAddAccountViewModel.swift",
+                "ListEditViewModel.swift",
+                "MediaTab.swift",
+                "RepliesTab.swift"
+              ],
+              "tasks_by_type": {
+                "SwiftCompile": {
+                  "count": 26,
+                  "seconds": 10.521
+                },
+                "CompileAssetCatalogVariant": {
+                  "count": 4,
+                  "seconds": 7.723
+                },
+                "SwiftDriver": {
+                  "count": 17,
+                  "seconds": 7.335
+                },
+                "SwiftEmitModule": {
+                  "count": 10,
+                  "seconds": 4.49
+                },
+                "Ld": {
+                  "count": 18,
+                  "seconds": 1.725
+                },
+                "ValidateEmbeddedBinary": {
+                  "count": 4,
+                  "seconds": 1.441
+                },
+                "ExtractAppIntentsMetadata": {
+                  "count": 13,
+                  "seconds": 0.672
+                },
+                "Copy": {
+                  "count": 29,
+                  "seconds": 0.251
+                },
+                "ProcessInfoPlistFile": {
+                  "count": 10,
+                  "seconds": 0.05
+                },
+                "CopySwiftLibs": {
+                  "count": 1,
+                  "seconds": 0.048
+                },
+                "ConstructStubExecutorLinkFileList": {
+                  "count": 5,
+                  "seconds": 0.039
+                },
+                "LinkAssetCatalog": {
+                  "count": 4,
+                  "seconds": 0.004
+                }
+              },
+              "discarded_contaminated_attempts": 1,
+              "discarded_durations_s": [
+                9.377
+              ],
+              "idle_waited_s": 25.58,
+              "idle_gate": {
+                "load_1m": 3.06,
+                "load_5m": 9.79,
+                "load_15m": 11.07,
+                "cpu_busy_pct": 0.93,
+                "thermal_nominal": true,
+                "thermal_speed_limit": null,
+                "waited_s": 12.79,
+                "competing_count": 0,
+                "top_foreign_procs": [
+                  {
+                    "pid": 171,
+                    "comm": "WindowServer",
+                    "cpu_pct": 1.3,
+                    "rss_mib": 72.9
+                  },
+                  {
+                    "pid": 166,
+                    "comm": "notifyd",
+                    "cpu_pct": 0.3,
+                    "rss_mib": 3.6
+                  },
+                  {
+                    "pid": 66713,
+                    "comm": "VNCPrivilegeProxy",
+                    "cpu_pct": 0.1,
+                    "rss_mib": 5.5
+                  },
+                  {
+                    "pid": 63948,
+                    "comm": "screensharingd",
+                    "cpu_pct": 0.1,
+                    "rss_mib": 7.9
+                  },
+                  {
+                    "pid": 140,
+                    "comm": "opendirectoryd",
+                    "cpu_pct": 0.1,
+                    "rss_mib": 17.5
+                  }
+                ],
+                "power_mode": {
+                  "low_power_mode": false
+                }
+              }
+            },
+            {
+              "rc": 0,
+              "wall_s": 9.419,
+              "cpu_user_s": 26.183,
+              "cpu_sys_s": 6.838,
+              "load_before": 2.86,
+              "load_after": 3.04,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "milestones": {
+                "t_cli_invocation": 0.286,
+                "t_resolve_pkg": 0.431,
+                "t_prebuild_pkg": 1.044,
+                "t_prepare_pkg": 1.638,
+                "t_build_request": 1.639,
+                "t_build_desc": 2.175,
+                "t_clang_stat_cache": 2.244,
+                "t_first_task": 2.331,
+                "t_first_error": null,
+                "t_timing_summary": 9.377,
+                "t_succeeded": 9.386
+              },
+              "phases": {
+                "cli_startup_s": 0.286,
+                "project_and_pkg_graph_s": 1.352,
+                "build_description_s": 0.606,
+                "task_execution_wall_s": 7.133,
+                "teardown_s": 0.042,
+                "clang_stat_cache_wall_s": 0.08
+              },
+              "pre_task_wall_s": 2.244,
+              "non_task_overhead_s": null,
+              "summary_task_count": 121,
+              "summary_task_sum_s": 24.838,
+              "exec_task_count": 160,
+              "cache_hits": 0,
+              "cache_misses": 0,
+              "cacheable_total": 0,
+              "uncached_task_s": 24.838,
+              "swift_compile_queries": 26,
+              "compiled_swift_files_count": 26,
+              "compiled_swift_files_sample": [
+                "AboutView.swift",
+                "AccountDetailMediaGridView.swift",
+                "AccountDetailView.swift",
+                "AccountStatusesListView.swift",
+                "AccountWidget.swift",
+                "Accounts.swift",
+                "AccountsListViewModel.swift",
+                "AddAccountsView.swift",
+                "AppAccountViewModel.swift",
+                "BoostsTab.swift",
+                "CurrentAccount.swift",
+                "EditAccountViewModel.swift",
+                "EditRelationshipNoteView.swift",
+                "ExploreView.swift",
+                "FavoritesTab.swift",
+                "FollowButton.swift",
+                "ListAddAccountViewModel.swift",
+                "ListEditViewModel.swift",
+                "MediaTab.swift",
+                "RepliesTab.swift"
+              ],
+              "tasks_by_type": {
+                "SwiftCompile": {
+                  "count": 26,
+                  "seconds": 9.699
+                },
+                "SwiftDriver": {
+                  "count": 17,
+                  "seconds": 7.292
+                },
+                "SwiftEmitModule": {
+                  "count": 10,
+                  "seconds": 3.945
+                },
+                "Ld": {
+                  "count": 18,
+                  "seconds": 1.614
+                },
+                "ValidateEmbeddedBinary": {
+                  "count": 4,
+                  "seconds": 1.447
+                },
+                "ExtractAppIntentsMetadata": {
+                  "count": 13,
+                  "seconds": 0.625
+                },
+                "Copy": {
+                  "count": 17,
+                  "seconds": 0.086
+                },
+                "CopySwiftLibs": {
+                  "count": 1,
+                  "seconds": 0.047
+                },
+                "ProcessInfoPlistFile": {
+                  "count": 10,
+                  "seconds": 0.042
+                },
+                "ConstructStubExecutorLinkFileList": {
+                  "count": 5,
+                  "seconds": 0.041
+                }
+              },
+              "discarded_contaminated_attempts": 0,
+              "discarded_durations_s": [],
+              "idle_waited_s": 10.72,
+              "idle_gate": {
+                "load_1m": 2.86,
+                "load_5m": 8.63,
+                "load_15m": 10.56,
+                "cpu_busy_pct": 0.86,
+                "thermal_nominal": true,
+                "thermal_speed_limit": null,
+                "waited_s": 10.72,
+                "competing_count": 0,
+                "top_foreign_procs": [
+                  {
+                    "pid": 171,
+                    "comm": "WindowServer",
+                    "cpu_pct": 1.7,
+                    "rss_mib": 72.9
+                  }
+                ],
+                "power_mode": {
+                  "low_power_mode": false
+                }
+              }
+            },
+            {
+              "rc": 0,
+              "wall_s": 9.461,
+              "cpu_user_s": 25.985,
+              "cpu_sys_s": 6.78,
+              "load_before": 2.88,
+              "load_after": 2.59,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "milestones": {
+                "t_cli_invocation": 0.289,
+                "t_resolve_pkg": 0.434,
+                "t_prebuild_pkg": 1.045,
+                "t_prepare_pkg": 1.627,
+                "t_build_request": 1.628,
+                "t_build_desc": 2.16,
+                "t_clang_stat_cache": 2.228,
+                "t_first_task": 2.315,
+                "t_first_error": null,
+                "t_timing_summary": 9.419,
+                "t_succeeded": 9.429
+              },
+              "phases": {
+                "cli_startup_s": 0.289,
+                "project_and_pkg_graph_s": 1.338,
+                "build_description_s": 0.601,
+                "task_execution_wall_s": 7.191,
+                "teardown_s": 0.042,
+                "clang_stat_cache_wall_s": 0.08
+              },
+              "pre_task_wall_s": 2.228,
+              "non_task_overhead_s": null,
+              "summary_task_count": 121,
+              "summary_task_sum_s": 24.24,
+              "exec_task_count": 160,
+              "cache_hits": 0,
+              "cache_misses": 0,
+              "cacheable_total": 0,
+              "uncached_task_s": 24.24,
+              "swift_compile_queries": 26,
+              "compiled_swift_files_count": 26,
+              "compiled_swift_files_sample": [
+                "AboutView.swift",
+                "AccountDetailMediaGridView.swift",
+                "AccountDetailView.swift",
+                "AccountStatusesListView.swift",
+                "AccountWidget.swift",
+                "Accounts.swift",
+                "AccountsListViewModel.swift",
+                "AddAccountsView.swift",
+                "AppAccountViewModel.swift",
+                "BoostsTab.swift",
+                "CurrentAccount.swift",
+                "EditAccountViewModel.swift",
+                "EditRelationshipNoteView.swift",
+                "ExploreView.swift",
+                "FavoritesTab.swift",
+                "FollowButton.swift",
+                "ListAddAccountViewModel.swift",
+                "ListEditViewModel.swift",
+                "MediaTab.swift",
+                "RepliesTab.swift"
+              ],
+              "tasks_by_type": {
+                "SwiftCompile": {
+                  "count": 26,
+                  "seconds": 9.498
+                },
+                "SwiftDriver": {
+                  "count": 17,
+                  "seconds": 6.988
+                },
+                "SwiftEmitModule": {
+                  "count": 10,
+                  "seconds": 3.907
+                },
+                "Ld": {
+                  "count": 18,
+                  "seconds": 1.547
+                },
+                "ValidateEmbeddedBinary": {
+                  "count": 4,
+                  "seconds": 1.442
+                },
+                "ExtractAppIntentsMetadata": {
+                  "count": 13,
+                  "seconds": 0.63
+                },
+                "Copy": {
+                  "count": 17,
+                  "seconds": 0.09
+                },
+                "ProcessInfoPlistFile": {
+                  "count": 10,
+                  "seconds": 0.047
+                },
+                "CopySwiftLibs": {
+                  "count": 1,
+                  "seconds": 0.047
+                },
+                "ConstructStubExecutorLinkFileList": {
+                  "count": 5,
+                  "seconds": 0.044
+                }
+              },
+              "discarded_contaminated_attempts": 0,
+              "discarded_durations_s": [],
+              "idle_waited_s": 10.72,
+              "idle_gate": {
+                "load_1m": 2.88,
+                "load_5m": 7.76,
+                "load_15m": 10.12,
+                "cpu_busy_pct": 0.7,
+                "thermal_nominal": true,
+                "thermal_speed_limit": null,
+                "waited_s": 10.72,
+                "competing_count": 0,
+                "top_foreign_procs": [
+                  {
+                    "pid": 171,
+                    "comm": "WindowServer",
+                    "cpu_pct": 1.5,
+                    "rss_mib": 72.9
+                  }
+                ],
+                "power_mode": {
+                  "low_power_mode": false
+                }
+              }
+            }
+          ]
+        },
+        "xcodebuild_cached": {
+          "warm_base_s": 38.151,
+          "first_apply_wall_s": 10.767,
+          "repeat_apply_wall_s": {
+            "n": 2,
+            "median": 6.681,
+            "min": 6.666,
+            "max": 6.695,
+            "p90": 6.695,
+            "p95": 6.695,
+            "p95_is_max": true,
+            "iqr": 0.0,
+            "ci95_low": 6.666,
+            "ci95_high": 6.695,
+            "mean": 6.681
+          },
+          "apply_wall_s": {
+            "n": 3,
+            "median": 6.695,
+            "min": 6.666,
+            "max": 10.767,
+            "p90": 10.767,
+            "p95": 10.767,
+            "p95_is_max": true,
+            "iqr": 0.029,
+            "ci95_low": 6.666,
+            "ci95_high": 10.767,
+            "mean": 8.043
+          },
+          "apply_tasks_median": 120.0,
+          "apply_task_sum_s": {
+            "n": 3,
+            "median": 12.586,
+            "min": 12.221,
+            "max": 25.826,
+            "p90": 25.826,
+            "p95": 25.826,
+            "p95_is_max": true,
+            "iqr": 0.365,
+            "ci95_low": 12.221,
+            "ci95_high": 25.826,
+            "mean": 16.878
+          },
+          "revert_wall_s": {
+            "n": 3,
+            "median": 6.674,
+            "min": 6.651,
+            "max": 8.1,
+            "p90": 8.1,
+            "p95": 8.1,
+            "p95_is_max": true,
+            "iqr": 0.023,
+            "ci95_low": 6.651,
+            "ci95_high": 8.1,
+            "mean": 7.142
+          },
+          "revert_tasks_median": 120.0,
+          "broken_compile_error": null,
+          "apply_runs": [
+            {
+              "rc": 0,
+              "wall_s": 10.767,
+              "cpu_user_s": 30.435,
+              "cpu_sys_s": 7.315,
+              "load_before": 4.13,
+              "load_after": 4.34,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "milestones": {
+                "t_cli_invocation": 0.287,
+                "t_resolve_pkg": 0.432,
+                "t_prebuild_pkg": 1.039,
+                "t_prepare_pkg": 1.645,
+                "t_build_request": 1.646,
+                "t_build_desc": 2.204,
+                "t_clang_stat_cache": 3.012,
+                "t_first_task": 2.629,
+                "t_first_error": null,
+                "t_timing_summary": 10.716,
+                "t_succeeded": 10.725
+              },
+              "phases": {
+                "cli_startup_s": 0.287,
+                "project_and_pkg_graph_s": 1.358,
+                "build_description_s": 0.984,
+                "task_execution_wall_s": 8.087,
+                "teardown_s": 0.052,
+                "clang_stat_cache_wall_s": 0.072
+              },
+              "pre_task_wall_s": 2.629,
+              "non_task_overhead_s": null,
+              "summary_task_count": 142,
+              "summary_task_sum_s": 25.826,
+              "exec_task_count": 158,
+              "cache_hits": 0,
+              "cache_misses": 36,
+              "cacheable_total": 36,
+              "uncached_task_s": 12.174,
+              "swift_compile_queries": 26,
+              "compiled_swift_files_count": 26,
+              "compiled_swift_files_sample": [
+                "AboutView.swift",
+                "AccountDetailMediaGridView.swift",
+                "AccountDetailView.swift",
+                "AccountStatusesListView.swift",
+                "AccountWidget.swift",
+                "Accounts.swift",
+                "AccountsListViewModel.swift",
+                "AddAccountsView.swift",
+                "AppAccountViewModel.swift",
+                "BoostsTab.swift",
+                "CurrentAccount.swift",
+                "EditAccountViewModel.swift",
+                "EditRelationshipNoteView.swift",
+                "ExploreView.swift",
+                "FavoritesTab.swift",
+                "FollowButton.swift",
+                "ListAddAccountViewModel.swift",
+                "ListEditViewModel.swift",
+                "MediaTab.swift",
+                "RepliesTab.swift"
+              ],
+              "tasks_by_type": {
+                "SwiftCompile": {
+                  "count": 26,
+                  "seconds": 9.694
+                },
+                "SwiftDriver": {
+                  "count": 17,
+                  "seconds": 8.218
+                },
+                "SwiftEmitModule": {
+                  "count": 10,
+                  "seconds": 3.958
+                },
+                "Ld": {
+                  "count": 18,
+                  "seconds": 1.652
+                },
+                "ValidateEmbeddedBinary": {
+                  "count": 4,
+                  "seconds": 1.448
+                },
+                "ExtractAppIntentsMetadata": {
+                  "count": 13,
+                  "seconds": 0.621
+                },
+                "Copy": {
+                  "count": 38,
+                  "seconds": 0.113
+                },
+                "CopySwiftLibs": {
+                  "count": 1,
+                  "seconds": 0.049
+                },
+                "ProcessInfoPlistFile": {
+                  "count": 10,
+                  "seconds": 0.037
+                },
+                "ConstructStubExecutorLinkFileList": {
+                  "count": 5,
+                  "seconds": 0.036
+                }
+              },
+              "discarded_contaminated_attempts": 0,
+              "discarded_durations_s": [],
+              "idle_waited_s": 39.69,
+              "idle_gate": {
+                "load_1m": 4.13,
+                "load_5m": 7.16,
+                "load_15m": 9.66,
+                "cpu_busy_pct": 0.78,
+                "thermal_nominal": true,
+                "thermal_speed_limit": null,
+                "waited_s": 39.69,
+                "competing_count": 0,
+                "top_foreign_procs": [
+                  {
+                    "pid": 171,
+                    "comm": "WindowServer",
+                    "cpu_pct": 1.3,
+                    "rss_mib": 72.9
+                  }
+                ],
+                "power_mode": {
+                  "low_power_mode": false
+                }
+              }
+            },
+            {
+              "rc": 0,
+              "wall_s": 6.695,
+              "cpu_user_s": 16.908,
+              "cpu_sys_s": 5.947,
+              "load_before": 3.09,
+              "load_after": 3.0,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "milestones": {
+                "t_cli_invocation": 0.288,
+                "t_resolve_pkg": 0.432,
+                "t_prebuild_pkg": 1.041,
+                "t_prepare_pkg": 1.638,
+                "t_build_request": 1.639,
+                "t_build_desc": 2.192,
+                "t_clang_stat_cache": 2.265,
+                "t_first_task": 2.23,
+                "t_first_error": null,
+                "t_timing_summary": 6.653,
+                "t_succeeded": 6.661
+              },
+              "phases": {
+                "cli_startup_s": 0.288,
+                "project_and_pkg_graph_s": 1.35,
+                "build_description_s": 0.592,
+                "task_execution_wall_s": 4.422,
+                "teardown_s": 0.042,
+                "clang_stat_cache_wall_s": 0.07
+              },
+              "pre_task_wall_s": 2.23,
+              "non_task_overhead_s": null,
+              "summary_task_count": 120,
+              "summary_task_sum_s": 12.586,
+              "exec_task_count": 134,
+              "cache_hits": 36,
+              "cache_misses": 0,
+              "cacheable_total": 36,
+              "uncached_task_s": 12.478,
+              "swift_compile_queries": 26,
+              "compiled_swift_files_count": 26,
+              "compiled_swift_files_sample": [
+                "AboutView.swift",
+                "AccountDetailMediaGridView.swift",
+                "AccountDetailView.swift",
+                "AccountStatusesListView.swift",
+                "AccountWidget.swift",
+                "Accounts.swift",
+                "AccountsListViewModel.swift",
+                "AddAccountsView.swift",
+                "AppAccountViewModel.swift",
+                "BoostsTab.swift",
+                "CurrentAccount.swift",
+                "EditAccountViewModel.swift",
+                "EditRelationshipNoteView.swift",
+                "ExploreView.swift",
+                "FavoritesTab.swift",
+                "FollowButton.swift",
+                "ListAddAccountViewModel.swift",
+                "ListEditViewModel.swift",
+                "MediaTab.swift",
+                "RepliesTab.swift"
+              ],
+              "tasks_by_type": {
+                "SwiftDriver": {
+                  "count": 17,
+                  "seconds": 8.491
+                },
+                "Ld": {
+                  "count": 18,
+                  "seconds": 1.656
+                },
+                "ValidateEmbeddedBinary": {
+                  "count": 4,
+                  "seconds": 1.431
+                },
+                "ExtractAppIntentsMetadata": {
+                  "count": 13,
+                  "seconds": 0.683
+                },
+                "Copy": {
+                  "count": 16,
+                  "seconds": 0.095
+                },
+                "SwiftCompile": {
+                  "count": 26,
+                  "seconds": 0.081
+                },
+                "CopySwiftLibs": {
+                  "count": 1,
+                  "seconds": 0.048
+                },
+                "ProcessInfoPlistFile": {
+                  "count": 10,
+                  "seconds": 0.037
+                },
+                "ConstructStubExecutorLinkFileList": {
+                  "count": 5,
+                  "seconds": 0.037
+                },
+                "SwiftEmitModule": {
+                  "count": 10,
+                  "seconds": 0.027
+                }
+              },
+              "discarded_contaminated_attempts": 0,
+              "discarded_durations_s": [],
+              "idle_waited_s": 12.79,
+              "idle_gate": {
+                "load_1m": 3.09,
+                "load_5m": 6.44,
+                "load_15m": 9.26,
+                "cpu_busy_pct": 2.1,
+                "thermal_nominal": true,
+                "thermal_speed_limit": null,
+                "waited_s": 12.79,
+                "competing_count": 0,
+                "top_foreign_procs": [
+                  {
+                    "pid": 405,
+                    "comm": "sysmond",
+                    "cpu_pct": 1.4,
+                    "rss_mib": 4.8
+                  },
+                  {
+                    "pid": 171,
+                    "comm": "WindowServer",
+                    "cpu_pct": 1.0,
+                    "rss_mib": 72.9
+                  },
+                  {
+                    "pid": 1,
+                    "comm": "launchd",
+                    "cpu_pct": 0.3,
+                    "rss_mib": 23.6
+                  },
+                  {
+                    "pid": 108,
+                    "comm": "systemstats",
+                    "cpu_pct": 0.2,
+                    "rss_mib": 7.7
+                  },
+                  {
+                    "pid": 177,
+                    "comm": "runningboardd",
+                    "cpu_pct": 0.1,
+                    "rss_mib": 17.3
+                  }
+                ],
+                "power_mode": {
+                  "low_power_mode": false
+                }
+              }
+            },
+            {
+              "rc": 0,
+              "wall_s": 6.666,
+              "cpu_user_s": 16.766,
+              "cpu_sys_s": 5.902,
+              "load_before": 2.8,
+              "load_after": 2.76,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "milestones": {
+                "t_cli_invocation": 0.289,
+                "t_resolve_pkg": 0.429,
+                "t_prebuild_pkg": 1.039,
+                "t_prepare_pkg": 1.642,
+                "t_build_request": 1.643,
+                "t_build_desc": 2.198,
+                "t_clang_stat_cache": 2.27,
+                "t_first_task": 2.236,
+                "t_first_error": null,
+                "t_timing_summary": 6.623,
+                "t_succeeded": 6.633
+              },
+              "phases": {
+                "cli_startup_s": 0.289,
+                "project_and_pkg_graph_s": 1.353,
+                "build_description_s": 0.594,
+                "task_execution_wall_s": 4.388,
+                "teardown_s": 0.042,
+                "clang_stat_cache_wall_s": 0.068
+              },
+              "pre_task_wall_s": 2.236,
+              "non_task_overhead_s": null,
+              "summary_task_count": 120,
+              "summary_task_sum_s": 12.221,
+              "exec_task_count": 133,
+              "cache_hits": 36,
+              "cache_misses": 0,
+              "cacheable_total": 36,
+              "uncached_task_s": 12.109,
+              "swift_compile_queries": 26,
+              "compiled_swift_files_count": 26,
+              "compiled_swift_files_sample": [
+                "AboutView.swift",
+                "AccountDetailMediaGridView.swift",
+                "AccountDetailView.swift",
+                "AccountStatusesListView.swift",
+                "AccountWidget.swift",
+                "Accounts.swift",
+                "AccountsListViewModel.swift",
+                "AddAccountsView.swift",
+                "AppAccountViewModel.swift",
+                "BoostsTab.swift",
+                "CurrentAccount.swift",
+                "EditAccountViewModel.swift",
+                "EditRelationshipNoteView.swift",
+                "ExploreView.swift",
+                "FavoritesTab.swift",
+                "FollowButton.swift",
+                "ListAddAccountViewModel.swift",
+                "ListEditViewModel.swift",
+                "MediaTab.swift",
+                "RepliesTab.swift"
+              ],
+              "tasks_by_type": {
+                "SwiftDriver": {
+                  "count": 17,
+                  "seconds": 8.196
+                },
+                "Ld": {
+                  "count": 18,
+                  "seconds": 1.639
+                },
+                "ValidateEmbeddedBinary": {
+                  "count": 4,
+                  "seconds": 1.421
+                },
+                "ExtractAppIntentsMetadata": {
+                  "count": 13,
+                  "seconds": 0.644
+                },
+                "Copy": {
+                  "count": 16,
+                  "seconds": 0.087
+                },
+                "SwiftCompile": {
+                  "count": 26,
+                  "seconds": 0.085
+                },
+                "CopySwiftLibs": {
+                  "count": 1,
+                  "seconds": 0.048
+                },
+                "ProcessInfoPlistFile": {
+                  "count": 10,
+                  "seconds": 0.038
+                },
+                "ConstructStubExecutorLinkFileList": {
+                  "count": 5,
+                  "seconds": 0.036
+                },
+                "SwiftEmitModule": {
+                  "count": 10,
+                  "seconds": 0.027
+                }
+              },
+              "discarded_contaminated_attempts": 0,
+              "discarded_durations_s": [],
+              "idle_waited_s": 12.79,
+              "idle_gate": {
+                "load_1m": 2.8,
+                "load_5m": 5.97,
+                "load_15m": 8.96,
+                "cpu_busy_pct": 1.17,
+                "thermal_nominal": true,
+                "thermal_speed_limit": null,
+                "waited_s": 12.79,
+                "competing_count": 0,
+                "top_foreign_procs": [
+                  {
+                    "pid": 171,
+                    "comm": "WindowServer",
+                    "cpu_pct": 1.7,
+                    "rss_mib": 72.9
+                  },
+                  {
+                    "pid": 176,
+                    "comm": "loginwindow",
+                    "cpu_pct": 0.3,
+                    "rss_mib": 106.3
+                  },
+                  {
+                    "pid": 98,
+                    "comm": "logd",
+                    "cpu_pct": 0.1,
+                    "rss_mib": 57.5
+                  }
+                ],
+                "power_mode": {
+                  "low_power_mode": false
+                }
+              }
+            }
+          ],
+          "revert_runs": [
+            {
+              "rc": 0,
+              "wall_s": 8.1,
+              "cpu_user_s": 24.413,
+              "cpu_sys_s": 6.755,
+              "load_before": 3.81,
+              "load_after": 3.69,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "milestones": {
+                "t_cli_invocation": 0.288,
+                "t_resolve_pkg": 0.434,
+                "t_prebuild_pkg": 1.045,
+                "t_prepare_pkg": 1.646,
+                "t_build_request": 1.647,
+                "t_build_desc": 2.202,
+                "t_clang_stat_cache": 2.274,
+                "t_first_task": 2.24,
+                "t_first_error": null,
+                "t_timing_summary": 8.057,
+                "t_succeeded": 8.066
+              },
+              "phases": {
+                "cli_startup_s": 0.288,
+                "project_and_pkg_graph_s": 1.357,
+                "build_description_s": 0.594,
+                "task_execution_wall_s": 5.817,
+                "teardown_s": 0.043,
+                "clang_stat_cache_wall_s": 0.066
+              },
+              "pre_task_wall_s": 2.24,
+              "non_task_overhead_s": null,
+              "summary_task_count": 120,
+              "summary_task_sum_s": 21.293,
+              "exec_task_count": 129,
+              "cache_hits": 14,
+              "cache_misses": 22,
+              "cacheable_total": 36,
+              "uncached_task_s": 12.546,
+              "swift_compile_queries": 26,
+              "compiled_swift_files_count": 26,
+              "compiled_swift_files_sample": [
+                "AboutView.swift",
+                "AccountDetailMediaGridView.swift",
+                "AccountDetailView.swift",
+                "AccountStatusesListView.swift",
+                "AccountWidget.swift",
+                "Accounts.swift",
+                "AccountsListViewModel.swift",
+                "AddAccountsView.swift",
+                "AppAccountViewModel.swift",
+                "BoostsTab.swift",
+                "CurrentAccount.swift",
+                "EditAccountViewModel.swift",
+                "EditRelationshipNoteView.swift",
+                "ExploreView.swift",
+                "FavoritesTab.swift",
+                "FollowButton.swift",
+                "ListAddAccountViewModel.swift",
+                "ListEditViewModel.swift",
+                "MediaTab.swift",
+                "RepliesTab.swift"
+              ],
+              "tasks_by_type": {
+                "SwiftDriver": {
+                  "count": 17,
+                  "seconds": 8.736
+                },
+                "SwiftCompile": {
+                  "count": 26,
+                  "seconds": 8.724
+                },
+                "Ld": {
+                  "count": 18,
+                  "seconds": 1.567
+                },
+                "ValidateEmbeddedBinary": {
+                  "count": 4,
+                  "seconds": 1.445
+                },
+                "ExtractAppIntentsMetadata": {
+                  "count": 13,
+                  "seconds": 0.596
+                },
+                "Copy": {
+                  "count": 16,
+                  "seconds": 0.084
+                },
+                "CopySwiftLibs": {
+                  "count": 1,
+                  "seconds": 0.045
+                },
+                "ConstructStubExecutorLinkFileList": {
+                  "count": 5,
+                  "seconds": 0.037
+                },
+                "ProcessInfoPlistFile": {
+                  "count": 10,
+                  "seconds": 0.036
+                },
+                "SwiftEmitModule": {
+                  "count": 10,
+                  "seconds": 0.023
+                }
+              },
+              "discarded_contaminated_attempts": 0,
+              "discarded_durations_s": [],
+              "idle_waited_s": 12.79,
+              "idle_gate": {
+                "load_1m": 3.81,
+                "load_5m": 6.85,
+                "load_15m": 9.48,
+                "cpu_busy_pct": 0.7,
+                "thermal_nominal": true,
+                "thermal_speed_limit": null,
+                "waited_s": 12.79,
+                "competing_count": 0,
+                "top_foreign_procs": [
+                  {
+                    "pid": 171,
+                    "comm": "WindowServer",
+                    "cpu_pct": 1.6,
+                    "rss_mib": 72.9
+                  }
+                ],
+                "power_mode": {
+                  "low_power_mode": false
+                }
+              }
+            },
+            {
+              "rc": 0,
+              "wall_s": 6.651,
+              "cpu_user_s": 16.759,
+              "cpu_sys_s": 5.874,
+              "load_before": 3.26,
+              "load_after": 3.32,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "milestones": {
+                "t_cli_invocation": 0.289,
+                "t_resolve_pkg": 0.43,
+                "t_prebuild_pkg": 1.036,
+                "t_prepare_pkg": 1.63,
+                "t_build_request": 1.631,
+                "t_build_desc": 2.175,
+                "t_clang_stat_cache": 2.247,
+                "t_first_task": 2.213,
+                "t_first_error": null,
+                "t_timing_summary": 6.609,
+                "t_succeeded": 6.617
+              },
+              "phases": {
+                "cli_startup_s": 0.289,
+                "project_and_pkg_graph_s": 1.341,
+                "build_description_s": 0.583,
+                "task_execution_wall_s": 4.396,
+                "teardown_s": 0.042,
+                "clang_stat_cache_wall_s": 0.067
+              },
+              "pre_task_wall_s": 2.213,
+              "non_task_overhead_s": null,
+              "summary_task_count": 120,
+              "summary_task_sum_s": 12.21,
+              "exec_task_count": 131,
+              "cache_hits": 36,
+              "cache_misses": 0,
+              "cacheable_total": 36,
+              "uncached_task_s": 12.101,
+              "swift_compile_queries": 26,
+              "compiled_swift_files_count": 26,
+              "compiled_swift_files_sample": [
+                "AboutView.swift",
+                "AccountDetailMediaGridView.swift",
+                "AccountDetailView.swift",
+                "AccountStatusesListView.swift",
+                "AccountWidget.swift",
+                "Accounts.swift",
+                "AccountsListViewModel.swift",
+                "AddAccountsView.swift",
+                "AppAccountViewModel.swift",
+                "BoostsTab.swift",
+                "CurrentAccount.swift",
+                "EditAccountViewModel.swift",
+                "EditRelationshipNoteView.swift",
+                "ExploreView.swift",
+                "FavoritesTab.swift",
+                "FollowButton.swift",
+                "ListAddAccountViewModel.swift",
+                "ListEditViewModel.swift",
+                "MediaTab.swift",
+                "RepliesTab.swift"
+              ],
+              "tasks_by_type": {
+                "SwiftDriver": {
+                  "count": 17,
+                  "seconds": 8.219
+                },
+                "Ld": {
+                  "count": 18,
+                  "seconds": 1.624
+                },
+                "ValidateEmbeddedBinary": {
+                  "count": 4,
+                  "seconds": 1.427
+                },
+                "ExtractAppIntentsMetadata": {
+                  "count": 13,
+                  "seconds": 0.621
+                },
+                "Copy": {
+                  "count": 16,
+                  "seconds": 0.088
+                },
+                "SwiftCompile": {
+                  "count": 26,
+                  "seconds": 0.085
+                },
+                "CopySwiftLibs": {
+                  "count": 1,
+                  "seconds": 0.048
+                },
+                "ProcessInfoPlistFile": {
+                  "count": 10,
+                  "seconds": 0.037
+                },
+                "ConstructStubExecutorLinkFileList": {
+                  "count": 5,
+                  "seconds": 0.037
+                },
+                "SwiftEmitModule": {
+                  "count": 10,
+                  "seconds": 0.024
+                }
+              },
+              "discarded_contaminated_attempts": 0,
+              "discarded_durations_s": [],
+              "idle_waited_s": 12.79,
+              "idle_gate": {
+                "load_1m": 3.26,
+                "load_5m": 6.27,
+                "load_15m": 9.13,
+                "cpu_busy_pct": 0.7,
+                "thermal_nominal": true,
+                "thermal_speed_limit": null,
+                "waited_s": 12.79,
+                "competing_count": 0,
+                "top_foreign_procs": [
+                  {
+                    "pid": 171,
+                    "comm": "WindowServer",
+                    "cpu_pct": 0.8,
+                    "rss_mib": 72.9
+                  },
+                  {
+                    "pid": 166,
+                    "comm": "notifyd",
+                    "cpu_pct": 0.3,
+                    "rss_mib": 3.6
+                  },
+                  {
+                    "pid": 112,
+                    "comm": "configd",
+                    "cpu_pct": 0.1,
+                    "rss_mib": 4.9
+                  }
+                ],
+                "power_mode": {
+                  "low_power_mode": false
+                }
+              }
+            },
+            {
+              "rc": 0,
+              "wall_s": 6.674,
+              "cpu_user_s": 16.868,
+              "cpu_sys_s": 5.914,
+              "load_before": 2.3,
+              "load_after": 2.19,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "milestones": {
+                "t_cli_invocation": 0.288,
+                "t_resolve_pkg": 0.433,
+                "t_prebuild_pkg": 1.045,
+                "t_prepare_pkg": 1.643,
+                "t_build_request": 1.644,
+                "t_build_desc": 2.193,
+                "t_clang_stat_cache": 2.265,
+                "t_first_task": 2.231,
+                "t_first_error": null,
+                "t_timing_summary": 6.632,
+                "t_succeeded": 6.641
+              },
+              "phases": {
+                "cli_startup_s": 0.288,
+                "project_and_pkg_graph_s": 1.354,
+                "build_description_s": 0.588,
+                "task_execution_wall_s": 4.402,
+                "teardown_s": 0.042,
+                "clang_stat_cache_wall_s": 0.08
+              },
+              "pre_task_wall_s": 2.231,
+              "non_task_overhead_s": null,
+              "summary_task_count": 120,
+              "summary_task_sum_s": 12.307,
+              "exec_task_count": 131,
+              "cache_hits": 36,
+              "cache_misses": 0,
+              "cacheable_total": 36,
+              "uncached_task_s": 12.208,
+              "swift_compile_queries": 26,
+              "compiled_swift_files_count": 26,
+              "compiled_swift_files_sample": [
+                "AboutView.swift",
+                "AccountDetailMediaGridView.swift",
+                "AccountDetailView.swift",
+                "AccountStatusesListView.swift",
+                "AccountWidget.swift",
+                "Accounts.swift",
+                "AccountsListViewModel.swift",
+                "AddAccountsView.swift",
+                "AppAccountViewModel.swift",
+                "BoostsTab.swift",
+                "CurrentAccount.swift",
+                "EditAccountViewModel.swift",
+                "EditRelationshipNoteView.swift",
+                "ExploreView.swift",
+                "FavoritesTab.swift",
+                "FollowButton.swift",
+                "ListAddAccountViewModel.swift",
+                "ListEditViewModel.swift",
+                "MediaTab.swift",
+                "RepliesTab.swift"
+              ],
+              "tasks_by_type": {
+                "SwiftDriver": {
+                  "count": 17,
+                  "seconds": 8.232
+                },
+                "Ld": {
+                  "count": 18,
+                  "seconds": 1.681
+                },
+                "ValidateEmbeddedBinary": {
+                  "count": 4,
+                  "seconds": 1.432
+                },
+                "ExtractAppIntentsMetadata": {
+                  "count": 13,
+                  "seconds": 0.652
+                },
+                "Copy": {
+                  "count": 16,
+                  "seconds": 0.088
+                },
+                "SwiftCompile": {
+                  "count": 26,
+                  "seconds": 0.075
+                },
+                "CopySwiftLibs": {
+                  "count": 1,
+                  "seconds": 0.048
+                },
+                "ConstructStubExecutorLinkFileList": {
+                  "count": 5,
+                  "seconds": 0.039
+                },
+                "ProcessInfoPlistFile": {
+                  "count": 10,
+                  "seconds": 0.036
+                },
+                "SwiftEmitModule": {
+                  "count": 10,
+                  "seconds": 0.024
+                }
+              },
+              "discarded_contaminated_attempts": 0,
+              "discarded_durations_s": [],
+              "idle_waited_s": 12.79,
+              "idle_gate": {
+                "load_1m": 2.3,
+                "load_5m": 5.6,
+                "load_15m": 8.74,
+                "cpu_busy_pct": 0.7,
+                "thermal_nominal": true,
+                "thermal_speed_limit": null,
+                "waited_s": 12.79,
+                "competing_count": 0,
+                "top_foreign_procs": [
+                  {
+                    "pid": 171,
+                    "comm": "WindowServer",
+                    "cpu_pct": 0.8,
+                    "rss_mib": 72.9
+                  },
+                  {
+                    "pid": 463,
+                    "comm": "WiFiAgent",
+                    "cpu_pct": 0.1,
+                    "rss_mib": 18.9
+                  },
+                  {
+                    "pid": 415,
+                    "comm": "secd",
+                    "cpu_pct": 0.1,
+                    "rss_mib": 10.6
+                  }
+                ],
+                "power_mode": {
+                  "low_power_mode": false
+                }
+              }
+            }
+          ]
+        },
+        "xcloom_direct": {
+          "warm_base_s": 66.79,
+          "first_apply_wall_s": 25.254,
+          "repeat_apply_wall_s": {
+            "n": 2,
+            "median": 0.456,
+            "min": 0.426,
+            "max": 0.485,
+            "p90": 0.485,
+            "p95": 0.485,
+            "p95_is_max": true,
+            "iqr": 0.0,
+            "ci95_low": 0.426,
+            "ci95_high": 0.485,
+            "mean": 0.456
+          },
+          "apply_wall_s": {
+            "n": 3,
+            "median": 0.485,
+            "min": 0.426,
+            "max": 25.254,
+            "p90": 25.254,
+            "p95": 25.254,
+            "p95_is_max": true,
+            "iqr": 0.059,
+            "ci95_low": 0.426,
+            "ci95_high": 25.254,
+            "mean": 8.722
+          },
+          "revert_wall_s": {
+            "n": 3,
+            "median": 0.431,
+            "min": 0.423,
+            "max": 0.481,
+            "p90": 0.481,
+            "p95": 0.481,
+            "p95_is_max": true,
+            "iqr": 0.008,
+            "ci95_low": 0.423,
+            "ci95_high": 0.481,
+            "mean": 0.445
+          },
+          "broken_compile_error": null,
+          "apply_runs": [
+            {
+              "rc": 0,
+              "wall_s": 25.254,
+              "cpu_user_s": 47.006,
+              "cpu_sys_s": 6.978,
+              "load_before": 2.55,
+              "load_after": 2.64,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "status": "succeeded",
+              "ok": true,
+              "engine": "direct",
+              "engine_fallback_reason": null,
+              "configuration": "Debug",
+              "platform": "ios-simulator",
+              "bundle_id": "com.example.IceCubesApp",
+              "app_rel_path": "direct-build/Products/Debug-iphonesimulator/Ice Cubes.app",
+              "app_under_dd": true,
+              "cache_hits": 30,
+              "cache_misses": 28,
+              "cas_hits": 30,
+              "cas_misses": 28,
+              "compiled_swift_targets": 5,
+              "cached_swift_targets": 0,
+              "compiled_spm_targets": 12,
+              "cached_spm_targets": 22,
+              "compiled_actool_catalogs": 0,
+              "cached_actool_catalogs": 4,
+              "delegated_targets": [],
+              "fallbacks": [],
+              "always_run_scripts": [],
+              "receipt_skip_reason": null,
+              "phase_timings_ms": {
+                "assets_ms": 14,
+                "bundle_sign_ms": 620,
+                "cli_init_ms": 1.73,
+                "compile_ms": 3558,
+                "dsym_ms": 0,
+                "finalize_ms": 2,
+                "link_ms": 635,
+                "pipeline_ms": 6,
+                "plan_ms": 81,
+                "process_total_ms": 25243.12,
+                "receipt_ms": 55,
+                "scripts_ms": 0,
+                "spm_ms": 20237,
+                "tokio_init_ms": 0.11,
+                "unattributed_ms": 9
+              },
+              "dd_mib": 702.67,
+              "xcloom_processes_after_exit": 0,
+              "stderr_tail": ""
+            },
+            {
+              "rc": 0,
+              "wall_s": 0.485,
+              "cpu_user_s": 0.514,
+              "cpu_sys_s": 0.71,
+              "load_before": 2.05,
+              "load_after": 2.05,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "status": "succeeded",
+              "ok": true,
+              "engine": "direct",
+              "engine_fallback_reason": null,
+              "configuration": "Debug",
+              "platform": "ios-simulator",
+              "bundle_id": "com.example.IceCubesApp",
+              "app_rel_path": "direct-build/Products/Debug-iphonesimulator/Ice Cubes.app",
+              "app_under_dd": true,
+              "cache_hits": 58,
+              "cache_misses": 0,
+              "cas_hits": 58,
+              "cas_misses": 0,
+              "compiled_swift_targets": 0,
+              "cached_swift_targets": 5,
+              "compiled_spm_targets": 0,
+              "cached_spm_targets": 34,
+              "compiled_actool_catalogs": 0,
+              "cached_actool_catalogs": 4,
+              "delegated_targets": [],
+              "fallbacks": [],
+              "always_run_scripts": [],
+              "receipt_skip_reason": null,
+              "phase_timings_ms": {
+                "assets_ms": 12,
+                "bundle_sign_ms": 97,
+                "cli_init_ms": 1.72,
+                "compile_ms": 14,
+                "dsym_ms": 0,
+                "finalize_ms": 5,
+                "link_ms": 109,
+                "pipeline_ms": 6,
+                "plan_ms": 80,
+                "process_total_ms": 473.67,
+                "receipt_ms": 54,
+                "scripts_ms": 0,
+                "spm_ms": 64,
+                "tokio_init_ms": 0.11,
+                "unattributed_ms": 10
+              },
+              "dd_mib": 696.32,
+              "xcloom_processes_after_exit": 0,
+              "stderr_tail": ""
+            },
+            {
+              "rc": 0,
+              "wall_s": 0.426,
+              "cpu_user_s": 0.457,
+              "cpu_sys_s": 0.714,
+              "load_before": 1.91,
+              "load_after": 1.91,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "status": "succeeded",
+              "ok": true,
+              "engine": "direct",
+              "engine_fallback_reason": null,
+              "configuration": "Debug",
+              "platform": "ios-simulator",
+              "bundle_id": "com.example.IceCubesApp",
+              "app_rel_path": "direct-build/Products/Debug-iphonesimulator/Ice Cubes.app",
+              "app_under_dd": true,
+              "cache_hits": 58,
+              "cache_misses": 0,
+              "cas_hits": 58,
+              "cas_misses": 0,
+              "compiled_swift_targets": 0,
+              "cached_swift_targets": 5,
+              "compiled_spm_targets": 0,
+              "cached_spm_targets": 34,
+              "compiled_actool_catalogs": 0,
+              "cached_actool_catalogs": 4,
+              "delegated_targets": [],
+              "fallbacks": [],
+              "always_run_scripts": [],
+              "receipt_skip_reason": null,
+              "phase_timings_ms": {
+                "assets_ms": 11,
+                "bundle_sign_ms": 87,
+                "cli_init_ms": 1.77,
+                "compile_ms": 13,
+                "dsym_ms": 0,
+                "finalize_ms": 5,
+                "link_ms": 63,
+                "pipeline_ms": 6,
+                "plan_ms": 80,
+                "process_total_ms": 414.69,
+                "receipt_ms": 54,
+                "scripts_ms": 0,
+                "spm_ms": 65,
+                "tokio_init_ms": 0.12,
+                "unattributed_ms": 9
+              },
+              "dd_mib": 696.32,
+              "xcloom_processes_after_exit": 0,
+              "stderr_tail": ""
+            }
+          ],
+          "revert_runs": [
+            {
+              "rc": 0,
+              "wall_s": 0.481,
+              "cpu_user_s": 0.518,
+              "cpu_sys_s": 0.743,
+              "load_before": 2.35,
+              "load_after": 2.35,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "status": "succeeded",
+              "ok": true,
+              "engine": "direct",
+              "engine_fallback_reason": null,
+              "configuration": "Debug",
+              "platform": "ios-simulator",
+              "bundle_id": "com.example.IceCubesApp",
+              "app_rel_path": "direct-build/Products/Debug-iphonesimulator/Ice Cubes.app",
+              "app_under_dd": true,
+              "cache_hits": 58,
+              "cache_misses": 0,
+              "cas_hits": 58,
+              "cas_misses": 0,
+              "compiled_swift_targets": 0,
+              "cached_swift_targets": 5,
+              "compiled_spm_targets": 0,
+              "cached_spm_targets": 34,
+              "compiled_actool_catalogs": 0,
+              "cached_actool_catalogs": 4,
+              "delegated_targets": [],
+              "fallbacks": [],
+              "always_run_scripts": [],
+              "receipt_skip_reason": null,
+              "phase_timings_ms": {
+                "assets_ms": 13,
+                "bundle_sign_ms": 94,
+                "cli_init_ms": 1.71,
+                "compile_ms": 17,
+                "dsym_ms": 0,
+                "finalize_ms": 5,
+                "link_ms": 99,
+                "pipeline_ms": 6,
+                "plan_ms": 80,
+                "process_total_ms": 469.61,
+                "receipt_ms": 54,
+                "scripts_ms": 0,
+                "spm_ms": 69,
+                "tokio_init_ms": 0.11,
+                "unattributed_ms": 9
+              },
+              "dd_mib": 696.32,
+              "xcloom_processes_after_exit": 0,
+              "stderr_tail": ""
+            },
+            {
+              "rc": 0,
+              "wall_s": 0.423,
+              "cpu_user_s": 0.458,
+              "cpu_sys_s": 0.727,
+              "load_before": 1.89,
+              "load_after": 1.89,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "status": "succeeded",
+              "ok": true,
+              "engine": "direct",
+              "engine_fallback_reason": null,
+              "configuration": "Debug",
+              "platform": "ios-simulator",
+              "bundle_id": "com.example.IceCubesApp",
+              "app_rel_path": "direct-build/Products/Debug-iphonesimulator/Ice Cubes.app",
+              "app_under_dd": true,
+              "cache_hits": 58,
+              "cache_misses": 0,
+              "cas_hits": 58,
+              "cas_misses": 0,
+              "compiled_swift_targets": 0,
+              "cached_swift_targets": 5,
+              "compiled_spm_targets": 0,
+              "cached_spm_targets": 34,
+              "compiled_actool_catalogs": 0,
+              "cached_actool_catalogs": 4,
+              "delegated_targets": [],
+              "fallbacks": [],
+              "always_run_scripts": [],
+              "receipt_skip_reason": null,
+              "phase_timings_ms": {
+                "assets_ms": 12,
+                "bundle_sign_ms": 82,
+                "cli_init_ms": 1.72,
+                "compile_ms": 14,
+                "dsym_ms": 0,
+                "finalize_ms": 5,
+                "link_ms": 64,
+                "pipeline_ms": 6,
+                "plan_ms": 80,
+                "process_total_ms": 412.58,
+                "receipt_ms": 54,
+                "scripts_ms": 0,
+                "spm_ms": 64,
+                "tokio_init_ms": 0.11,
+                "unattributed_ms": 8
+              },
+              "dd_mib": 696.32,
+              "xcloom_processes_after_exit": 0,
+              "stderr_tail": ""
+            },
+            {
+              "rc": 0,
+              "wall_s": 0.431,
+              "cpu_user_s": 0.459,
+              "cpu_sys_s": 0.727,
+              "load_before": 1.71,
+              "load_after": 1.71,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "status": "succeeded",
+              "ok": true,
+              "engine": "direct",
+              "engine_fallback_reason": null,
+              "configuration": "Debug",
+              "platform": "ios-simulator",
+              "bundle_id": "com.example.IceCubesApp",
+              "app_rel_path": "direct-build/Products/Debug-iphonesimulator/Ice Cubes.app",
+              "app_under_dd": true,
+              "cache_hits": 58,
+              "cache_misses": 0,
+              "cas_hits": 58,
+              "cas_misses": 0,
+              "compiled_swift_targets": 0,
+              "cached_swift_targets": 5,
+              "compiled_spm_targets": 0,
+              "cached_spm_targets": 34,
+              "compiled_actool_catalogs": 0,
+              "cached_actool_catalogs": 4,
+              "delegated_targets": [],
+              "fallbacks": [],
+              "always_run_scripts": [],
+              "receipt_skip_reason": null,
+              "phase_timings_ms": {
+                "assets_ms": 11,
+                "bundle_sign_ms": 92,
+                "cli_init_ms": 1.75,
+                "compile_ms": 13,
+                "dsym_ms": 0,
+                "finalize_ms": 5,
+                "link_ms": 63,
+                "pipeline_ms": 6,
+                "plan_ms": 81,
+                "process_total_ms": 420.06,
+                "receipt_ms": 54,
+                "scripts_ms": 0,
+                "spm_ms": 65,
+                "tokio_init_ms": 0.11,
+                "unattributed_ms": 7
+              },
+              "dd_mib": 696.32,
+              "xcloom_processes_after_exit": 0,
+              "stderr_tail": ""
+            }
+          ]
+        }
+      }
+    },
+    "icecubes_pr2494_4mod_public_model": {
+      "pr": {
+        "id": "icecubes_pr2494_4mod_public_model",
+        "preset": "icecubes",
+        "repo": "https://github.com/Dimillian/IceCubesApp",
+        "pr_number": 2494,
+        "title": "Add Collections notification support",
+        "category": "4_module_public_model_feature",
+        "base_sha": "b2db3033fbf67a97b54d25d6dac2df8a029b26b1",
+        "merge_sha": "cb4ca9164f482b1b24b03bb927da135dfdcf46b2",
+        "use_github_patch": true,
+        "broken_paths": [
+          "Packages/Models"
+        ],
+        "measure_roundtrip": true
+      },
+      "error": "PR icecubes_pr2494_4mod_public_model base_sha mismatch: pinned base_sha=b2db3033fbf67a97b54d25d6dac2df8a029b26b1 != merge^1=b558bd09f6905c9a26f74a462a70f738a6388436"
+    },
+    "swiftfin_pr2506_ui_1line": {
+      "pr": {
+        "id": "swiftfin_pr2506_ui_1line",
+        "preset": "swiftfin",
+        "repo": "https://github.com/jellyfin/Swiftfin",
+        "pr_number": 2506,
+        "title": "Show iPad status bar when controls are visible",
+        "category": "app_ui_1line_real_pr",
+        "base_sha": "8fa2e2fd2938cb4377c9b73cc08d61e054f625ef",
+        "merge_sha": "3cd741ce8c27d625f83554fcd7dcd59c27f8cb44",
+        "use_github_patch": true,
+        "broken_paths": null,
+        "measure_roundtrip": true
+      },
+      "resolved_base_sha": "8fa2e2fd2938cb4377c9b73cc08d61e054f625ef",
+      "resolved_merge_sha": "3cd741ce8c27d625f83554fcd7dcd59c27f8cb44",
+      "diff_shortstat": "1 file changed, 1 insertion(+), 1 deletion(-)",
+      "changed_files_count": 1,
+      "changed_files": [
+        "Shared/Views/VideoPlayer/VideoPlayer.swift"
+      ],
+      "modes": {
+        "xcodebuild_default": {
+          "warm_base_s": 62.129,
+          "first_apply_wall_s": 15.202,
+          "repeat_apply_wall_s": {
+            "n": 2,
+            "median": 15.168,
+            "min": 15.149,
+            "max": 15.187,
+            "p90": 15.187,
+            "p95": 15.187,
+            "p95_is_max": true,
+            "iqr": 0.0,
+            "ci95_low": 15.149,
+            "ci95_high": 15.187,
+            "mean": 15.168
+          },
+          "apply_wall_s": {
+            "n": 3,
+            "median": 15.187,
+            "min": 15.149,
+            "max": 15.202,
+            "p90": 15.202,
+            "p95": 15.202,
+            "p95_is_max": true,
+            "iqr": 0.038,
+            "ci95_low": 15.149,
+            "ci95_high": 15.202,
+            "mean": 15.179
+          },
+          "apply_tasks_median": 14.0,
+          "apply_task_sum_s": {
+            "n": 3,
+            "median": 9.108,
+            "min": 9.091,
+            "max": 9.138,
+            "p90": 9.138,
+            "p95": 9.138,
+            "p95_is_max": true,
+            "iqr": 0.017,
+            "ci95_low": 9.091,
+            "ci95_high": 9.138,
+            "mean": 9.112
+          },
+          "revert_wall_s": {
+            "n": 3,
+            "median": 15.16,
+            "min": 15.146,
+            "max": 15.185,
+            "p90": 15.185,
+            "p95": 15.185,
+            "p95_is_max": true,
+            "iqr": 0.014,
+            "ci95_low": 15.146,
+            "ci95_high": 15.185,
+            "mean": 15.164
+          },
+          "revert_tasks_median": 14.0,
+          "broken_compile_error": null,
+          "apply_runs": [
+            {
+              "rc": 0,
+              "wall_s": 15.202,
+              "cpu_user_s": 16.072,
+              "cpu_sys_s": 1.719,
+              "load_before": 4.18,
+              "load_after": 3.47,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "milestones": {
+                "t_cli_invocation": 0.289,
+                "t_resolve_pkg": 0.445,
+                "t_prebuild_pkg": 2.345,
+                "t_prepare_pkg": 3.755,
+                "t_build_request": 3.757,
+                "t_build_desc": 5.035,
+                "t_clang_stat_cache": 5.22,
+                "t_first_task": 5.633,
+                "t_first_error": null,
+                "t_timing_summary": 15.129,
+                "t_succeeded": 15.139
+              },
+              "phases": {
+                "cli_startup_s": 0.289,
+                "project_and_pkg_graph_s": 3.466,
+                "build_description_s": 1.466,
+                "task_execution_wall_s": 9.908,
+                "teardown_s": 0.074,
+                "clang_stat_cache_wall_s": 0.146
+              },
+              "pre_task_wall_s": 5.22,
+              "non_task_overhead_s": 6.064,
+              "summary_task_count": 24,
+              "summary_task_sum_s": 9.138,
+              "exec_task_count": 26,
+              "cache_hits": 0,
+              "cache_misses": 0,
+              "cacheable_total": 0,
+              "uncached_task_s": 9.138,
+              "swift_compile_queries": 1,
+              "compiled_swift_files_count": 1,
+              "compiled_swift_files_sample": [
+                "VideoPlayer.swift"
+              ],
+              "tasks_by_type": {
+                "SwiftEmitModule": {
+                  "count": 1,
+                  "seconds": 6.305
+                },
+                "SwiftDriver": {
+                  "count": 1,
+                  "seconds": 1.298
+                },
+                "SwiftCompile": {
+                  "count": 1,
+                  "seconds": 0.577
+                },
+                "PhaseScriptExecution": {
+                  "count": 4,
+                  "seconds": 0.41
+                },
+                "Ld": {
+                  "count": 2,
+                  "seconds": 0.335
+                },
+                "CopySwiftLibs": {
+                  "count": 1,
+                  "seconds": 0.09
+                },
+                "ExtractAppIntentsMetadata": {
+                  "count": 1,
+                  "seconds": 0.061
+                },
+                "ConstructStubExecutorLinkFileList": {
+                  "count": 1,
+                  "seconds": 0.029
+                },
+                "Copy": {
+                  "count": 11,
+                  "seconds": 0.02
+                },
+                "ProcessInfoPlistFile": {
+                  "count": 1,
+                  "seconds": 0.013
+                }
+              },
+              "discarded_contaminated_attempts": 0,
+              "discarded_durations_s": [],
+              "idle_waited_s": 43.85,
+              "idle_gate": {
+                "load_1m": 4.18,
+                "load_5m": 4.65,
+                "load_15m": 7.28,
+                "cpu_busy_pct": 1.17,
+                "thermal_nominal": true,
+                "thermal_speed_limit": null,
+                "waited_s": 43.85,
+                "competing_count": 0,
+                "top_foreign_procs": [
+                  {
+                    "pid": 171,
+                    "comm": "WindowServer",
+                    "cpu_pct": 1.1,
+                    "rss_mib": 72.9
+                  },
+                  {
+                    "pid": 63948,
+                    "comm": "screensharingd",
+                    "cpu_pct": 0.3,
+                    "rss_mib": 9.0
+                  },
+                  {
+                    "pid": 177,
+                    "comm": "runningboardd",
+                    "cpu_pct": 0.3,
+                    "rss_mib": 17.3
+                  },
+                  {
+                    "pid": 140,
+                    "comm": "opendirectoryd",
+                    "cpu_pct": 0.2,
+                    "rss_mib": 17.5
+                  },
+                  {
+                    "pid": 135,
+                    "comm": "syslogd",
+                    "cpu_pct": 0.2,
+                    "rss_mib": 1.9
+                  }
+                ],
+                "power_mode": {
+                  "low_power_mode": false
+                }
+              }
+            },
+            {
+              "rc": 0,
+              "wall_s": 15.149,
+              "cpu_user_s": 16.023,
+              "cpu_sys_s": 1.696,
+              "load_before": 2.37,
+              "load_after": 2.14,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "milestones": {
+                "t_cli_invocation": 0.294,
+                "t_resolve_pkg": 0.448,
+                "t_prebuild_pkg": 2.346,
+                "t_prepare_pkg": 3.739,
+                "t_build_request": 3.741,
+                "t_build_desc": 5.006,
+                "t_clang_stat_cache": 5.19,
+                "t_first_task": 5.617,
+                "t_first_error": null,
+                "t_timing_summary": 15.077,
+                "t_succeeded": 15.087
+              },
+              "phases": {
+                "cli_startup_s": 0.294,
+                "project_and_pkg_graph_s": 3.446,
+                "build_description_s": 1.451,
+                "task_execution_wall_s": 9.887,
+                "teardown_s": 0.072,
+                "clang_stat_cache_wall_s": 0.161
+              },
+              "pre_task_wall_s": 5.19,
+              "non_task_overhead_s": 6.058,
+              "summary_task_count": 14,
+              "summary_task_sum_s": 9.091,
+              "exec_task_count": 16,
+              "cache_hits": 0,
+              "cache_misses": 0,
+              "cacheable_total": 0,
+              "uncached_task_s": 9.091,
+              "swift_compile_queries": 1,
+              "compiled_swift_files_count": 1,
+              "compiled_swift_files_sample": [
+                "VideoPlayer.swift"
+              ],
+              "tasks_by_type": {
+                "SwiftEmitModule": {
+                  "count": 1,
+                  "seconds": 6.299
+                },
+                "SwiftDriver": {
+                  "count": 1,
+                  "seconds": 1.289
+                },
+                "SwiftCompile": {
+                  "count": 1,
+                  "seconds": 0.576
+                },
+                "PhaseScriptExecution": {
+                  "count": 4,
+                  "seconds": 0.41
+                },
+                "Ld": {
+                  "count": 2,
+                  "seconds": 0.336
+                },
+                "CopySwiftLibs": {
+                  "count": 1,
+                  "seconds": 0.09
+                },
+                "ExtractAppIntentsMetadata": {
+                  "count": 1,
+                  "seconds": 0.06
+                },
+                "ConstructStubExecutorLinkFileList": {
+                  "count": 1,
+                  "seconds": 0.028
+                },
+                "Copy": {
+                  "count": 2,
+                  "seconds": 0.003
+                }
+              },
+              "discarded_contaminated_attempts": 0,
+              "discarded_durations_s": [],
+              "idle_waited_s": 12.81,
+              "idle_gate": {
+                "load_1m": 2.37,
+                "load_5m": 4.01,
+                "load_15m": 6.84,
+                "cpu_busy_pct": 0.7,
+                "thermal_nominal": true,
+                "thermal_speed_limit": null,
+                "waited_s": 12.81,
+                "competing_count": 0,
+                "top_foreign_procs": [
+                  {
+                    "pid": 171,
+                    "comm": "WindowServer",
+                    "cpu_pct": 1.0,
+                    "rss_mib": 72.9
+                  }
+                ],
+                "power_mode": {
+                  "low_power_mode": false
+                }
+              }
+            },
+            {
+              "rc": 0,
+              "wall_s": 15.187,
+              "cpu_user_s": 16.029,
+              "cpu_sys_s": 1.697,
+              "load_before": 1.99,
+              "load_after": 1.84,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "milestones": {
+                "t_cli_invocation": 0.293,
+                "t_resolve_pkg": 0.448,
+                "t_prebuild_pkg": 2.354,
+                "t_prepare_pkg": 3.747,
+                "t_build_request": 3.749,
+                "t_build_desc": 5.021,
+                "t_clang_stat_cache": 5.206,
+                "t_first_task": 5.638,
+                "t_first_error": null,
+                "t_timing_summary": 15.115,
+                "t_succeeded": 15.126
+              },
+              "phases": {
+                "cli_startup_s": 0.293,
+                "project_and_pkg_graph_s": 3.454,
+                "build_description_s": 1.459,
+                "task_execution_wall_s": 9.909,
+                "teardown_s": 0.072,
+                "clang_stat_cache_wall_s": 0.164
+              },
+              "pre_task_wall_s": 5.206,
+              "non_task_overhead_s": 6.079,
+              "summary_task_count": 14,
+              "summary_task_sum_s": 9.108,
+              "exec_task_count": 16,
+              "cache_hits": 0,
+              "cache_misses": 0,
+              "cacheable_total": 0,
+              "uncached_task_s": 9.108,
+              "swift_compile_queries": 1,
+              "compiled_swift_files_count": 1,
+              "compiled_swift_files_sample": [
+                "VideoPlayer.swift"
+              ],
+              "tasks_by_type": {
+                "SwiftEmitModule": {
+                  "count": 1,
+                  "seconds": 6.314
+                },
+                "SwiftDriver": {
+                  "count": 1,
+                  "seconds": 1.289
+                },
+                "SwiftCompile": {
+                  "count": 1,
+                  "seconds": 0.575
+                },
+                "PhaseScriptExecution": {
+                  "count": 4,
+                  "seconds": 0.409
+                },
+                "Ld": {
+                  "count": 2,
+                  "seconds": 0.339
+                },
+                "CopySwiftLibs": {
+                  "count": 1,
+                  "seconds": 0.09
+                },
+                "ExtractAppIntentsMetadata": {
+                  "count": 1,
+                  "seconds": 0.061
+                },
+                "ConstructStubExecutorLinkFileList": {
+                  "count": 1,
+                  "seconds": 0.028
+                },
+                "Copy": {
+                  "count": 2,
+                  "seconds": 0.003
+                }
+              },
+              "discarded_contaminated_attempts": 0,
+              "discarded_durations_s": [],
+              "idle_waited_s": 12.8,
+              "idle_gate": {
+                "load_1m": 1.99,
+                "load_5m": 3.56,
+                "load_15m": 6.44,
+                "cpu_busy_pct": 0.93,
+                "thermal_nominal": true,
+                "thermal_speed_limit": null,
+                "waited_s": 12.8,
+                "competing_count": 0,
+                "top_foreign_procs": [
+                  {
+                    "pid": 171,
+                    "comm": "WindowServer",
+                    "cpu_pct": 1.4,
+                    "rss_mib": 72.9
+                  },
+                  {
+                    "pid": 98,
+                    "comm": "logd",
+                    "cpu_pct": 0.1,
+                    "rss_mib": 57.0
+                  }
+                ],
+                "power_mode": {
+                  "low_power_mode": false
+                }
+              }
+            }
+          ],
+          "revert_runs": [
+            {
+              "rc": 0,
+              "wall_s": 15.146,
+              "cpu_user_s": 16.009,
+              "cpu_sys_s": 1.706,
+              "load_before": 3.0,
+              "load_after": 2.64,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "milestones": {
+                "t_cli_invocation": 0.287,
+                "t_resolve_pkg": 0.446,
+                "t_prebuild_pkg": 2.349,
+                "t_prepare_pkg": 3.734,
+                "t_build_request": 3.736,
+                "t_build_desc": 4.981,
+                "t_clang_stat_cache": 5.164,
+                "t_first_task": 5.592,
+                "t_first_error": null,
+                "t_timing_summary": 15.074,
+                "t_succeeded": 15.084
+              },
+              "phases": {
+                "cli_startup_s": 0.287,
+                "project_and_pkg_graph_s": 3.447,
+                "build_description_s": 1.43,
+                "task_execution_wall_s": 9.91,
+                "teardown_s": 0.073,
+                "clang_stat_cache_wall_s": 0.161
+              },
+              "pre_task_wall_s": 5.164,
+              "non_task_overhead_s": 6.032,
+              "summary_task_count": 14,
+              "summary_task_sum_s": 9.114,
+              "exec_task_count": 16,
+              "cache_hits": 0,
+              "cache_misses": 0,
+              "cacheable_total": 0,
+              "uncached_task_s": 9.114,
+              "swift_compile_queries": 1,
+              "compiled_swift_files_count": 1,
+              "compiled_swift_files_sample": [
+                "VideoPlayer.swift"
+              ],
+              "tasks_by_type": {
+                "SwiftEmitModule": {
+                  "count": 1,
+                  "seconds": 6.306
+                },
+                "SwiftDriver": {
+                  "count": 1,
+                  "seconds": 1.3
+                },
+                "SwiftCompile": {
+                  "count": 1,
+                  "seconds": 0.579
+                },
+                "PhaseScriptExecution": {
+                  "count": 4,
+                  "seconds": 0.409
+                },
+                "Ld": {
+                  "count": 2,
+                  "seconds": 0.339
+                },
+                "CopySwiftLibs": {
+                  "count": 1,
+                  "seconds": 0.09
+                },
+                "ExtractAppIntentsMetadata": {
+                  "count": 1,
+                  "seconds": 0.06
+                },
+                "ConstructStubExecutorLinkFileList": {
+                  "count": 1,
+                  "seconds": 0.028
+                },
+                "Copy": {
+                  "count": 2,
+                  "seconds": 0.003
+                }
+              },
+              "discarded_contaminated_attempts": 0,
+              "discarded_durations_s": [],
+              "idle_waited_s": 10.72,
+              "idle_gate": {
+                "load_1m": 3.0,
+                "load_5m": 4.31,
+                "load_15m": 7.06,
+                "cpu_busy_pct": 2.11,
+                "thermal_nominal": true,
+                "thermal_speed_limit": null,
+                "waited_s": 10.72,
+                "competing_count": 0,
+                "top_foreign_procs": [
+                  {
+                    "pid": 152,
+                    "comm": "dasd",
+                    "cpu_pct": 2.5,
+                    "rss_mib": 15.8
+                  },
+                  {
+                    "pid": 171,
+                    "comm": "WindowServer",
+                    "cpu_pct": 1.9,
+                    "rss_mib": 72.9
+                  },
+                  {
+                    "pid": 654,
+                    "comm": "appstoreagent",
+                    "cpu_pct": 1.7,
+                    "rss_mib": 22.8
+                  },
+                  {
+                    "pid": 655,
+                    "comm": "diagnostics_agent",
+                    "cpu_pct": 1.3,
+                    "rss_mib": 5.5
+                  },
+                  {
+                    "pid": 177,
+                    "comm": "runningboardd",
+                    "cpu_pct": 1.3,
+                    "rss_mib": 17.3
+                  }
+                ],
+                "power_mode": {
+                  "low_power_mode": false
+                }
+              }
+            },
+            {
+              "rc": 0,
+              "wall_s": 15.185,
+              "cpu_user_s": 16.041,
+              "cpu_sys_s": 1.711,
+              "load_before": 2.27,
+              "load_after": 1.99,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "milestones": {
+                "t_cli_invocation": 0.293,
+                "t_resolve_pkg": 0.447,
+                "t_prebuild_pkg": 2.349,
+                "t_prepare_pkg": 3.744,
+                "t_build_request": 3.746,
+                "t_build_desc": 5.027,
+                "t_clang_stat_cache": 5.213,
+                "t_first_task": 5.646,
+                "t_first_error": null,
+                "t_timing_summary": 15.111,
+                "t_succeeded": 15.122
+              },
+              "phases": {
+                "cli_startup_s": 0.293,
+                "project_and_pkg_graph_s": 3.451,
+                "build_description_s": 1.469,
+                "task_execution_wall_s": 9.898,
+                "teardown_s": 0.073,
+                "clang_stat_cache_wall_s": 0.164
+              },
+              "pre_task_wall_s": 5.213,
+              "non_task_overhead_s": 6.086,
+              "summary_task_count": 14,
+              "summary_task_sum_s": 9.099,
+              "exec_task_count": 16,
+              "cache_hits": 0,
+              "cache_misses": 0,
+              "cacheable_total": 0,
+              "uncached_task_s": 9.099,
+              "swift_compile_queries": 1,
+              "compiled_swift_files_count": 1,
+              "compiled_swift_files_sample": [
+                "VideoPlayer.swift"
+              ],
+              "tasks_by_type": {
+                "SwiftEmitModule": {
+                  "count": 1,
+                  "seconds": 6.299
+                },
+                "SwiftDriver": {
+                  "count": 1,
+                  "seconds": 1.288
+                },
+                "SwiftCompile": {
+                  "count": 1,
+                  "seconds": 0.58
+                },
+                "PhaseScriptExecution": {
+                  "count": 4,
+                  "seconds": 0.41
+                },
+                "Ld": {
+                  "count": 2,
+                  "seconds": 0.34
+                },
+                "CopySwiftLibs": {
+                  "count": 1,
+                  "seconds": 0.09
+                },
+                "ExtractAppIntentsMetadata": {
+                  "count": 1,
+                  "seconds": 0.061
+                },
+                "ConstructStubExecutorLinkFileList": {
+                  "count": 1,
+                  "seconds": 0.028
+                },
+                "Copy": {
+                  "count": 2,
+                  "seconds": 0.003
+                }
+              },
+              "discarded_contaminated_attempts": 0,
+              "discarded_durations_s": [],
+              "idle_waited_s": 12.78,
+              "idle_gate": {
+                "load_1m": 2.27,
+                "load_5m": 3.8,
+                "load_15m": 6.65,
+                "cpu_busy_pct": 0.86,
+                "thermal_nominal": true,
+                "thermal_speed_limit": null,
+                "waited_s": 12.78,
+                "competing_count": 0,
+                "top_foreign_procs": [
+                  {
+                    "pid": 171,
+                    "comm": "WindowServer",
+                    "cpu_pct": 1.2,
+                    "rss_mib": 72.9
+                  }
+                ],
+                "power_mode": {
+                  "low_power_mode": false
+                }
+              }
+            },
+            {
+              "rc": 0,
+              "wall_s": 15.16,
+              "cpu_user_s": 16.042,
+              "cpu_sys_s": 1.694,
+              "load_before": 1.72,
+              "load_after": 1.72,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "milestones": {
+                "t_cli_invocation": 0.292,
+                "t_resolve_pkg": 0.447,
+                "t_prebuild_pkg": 2.348,
+                "t_prepare_pkg": 3.733,
+                "t_build_request": 3.735,
+                "t_build_desc": 4.995,
+                "t_clang_stat_cache": 5.18,
+                "t_first_task": 5.606,
+                "t_first_error": null,
+                "t_timing_summary": 15.086,
+                "t_succeeded": 15.096
+              },
+              "phases": {
+                "cli_startup_s": 0.292,
+                "project_and_pkg_graph_s": 3.441,
+                "build_description_s": 1.447,
+                "task_execution_wall_s": 9.906,
+                "teardown_s": 0.075,
+                "clang_stat_cache_wall_s": 0.161
+              },
+              "pre_task_wall_s": 5.18,
+              "non_task_overhead_s": 6.053,
+              "summary_task_count": 14,
+              "summary_task_sum_s": 9.107,
+              "exec_task_count": 16,
+              "cache_hits": 0,
+              "cache_misses": 0,
+              "cacheable_total": 0,
+              "uncached_task_s": 9.107,
+              "swift_compile_queries": 1,
+              "compiled_swift_files_count": 1,
+              "compiled_swift_files_sample": [
+                "VideoPlayer.swift"
+              ],
+              "tasks_by_type": {
+                "SwiftEmitModule": {
+                  "count": 1,
+                  "seconds": 6.313
+                },
+                "SwiftDriver": {
+                  "count": 1,
+                  "seconds": 1.29
+                },
+                "SwiftCompile": {
+                  "count": 1,
+                  "seconds": 0.577
+                },
+                "PhaseScriptExecution": {
+                  "count": 4,
+                  "seconds": 0.41
+                },
+                "Ld": {
+                  "count": 2,
+                  "seconds": 0.336
+                },
+                "CopySwiftLibs": {
+                  "count": 1,
+                  "seconds": 0.09
+                },
+                "ExtractAppIntentsMetadata": {
+                  "count": 1,
+                  "seconds": 0.06
+                },
+                "ConstructStubExecutorLinkFileList": {
+                  "count": 1,
+                  "seconds": 0.028
+                },
+                "Copy": {
+                  "count": 2,
+                  "seconds": 0.003
+                }
+              },
+              "discarded_contaminated_attempts": 0,
+              "discarded_durations_s": [],
+              "idle_waited_s": 12.8,
+              "idle_gate": {
+                "load_1m": 1.72,
+                "load_5m": 3.34,
+                "load_15m": 6.27,
+                "cpu_busy_pct": 0.93,
+                "thermal_nominal": true,
+                "thermal_speed_limit": null,
+                "waited_s": 12.8,
+                "competing_count": 0,
+                "top_foreign_procs": [
+                  {
+                    "pid": 171,
+                    "comm": "WindowServer",
+                    "cpu_pct": 1.3,
+                    "rss_mib": 73.0
+                  }
+                ],
+                "power_mode": {
+                  "low_power_mode": false
+                }
+              }
+            }
+          ]
+        },
+        "xcodebuild_cached": {
+          "warm_base_s": 64.23,
+          "first_apply_wall_s": 15.468,
+          "repeat_apply_wall_s": {
+            "n": 2,
+            "median": 9.145,
+            "min": 9.136,
+            "max": 9.153,
+            "p90": 9.153,
+            "p95": 9.153,
+            "p95_is_max": true,
+            "iqr": 0.0,
+            "ci95_low": 9.136,
+            "ci95_high": 9.153,
+            "mean": 9.145
+          },
+          "apply_wall_s": {
+            "n": 3,
+            "median": 9.153,
+            "min": 9.136,
+            "max": 15.468,
+            "p90": 15.468,
+            "p95": 15.468,
+            "p95_is_max": true,
+            "iqr": 0.017,
+            "ci95_low": 9.136,
+            "ci95_high": 15.468,
+            "mean": 11.252
+          },
+          "apply_tasks_median": 13.0,
+          "apply_task_sum_s": {
+            "n": 3,
+            "median": 2.5,
+            "min": 2.494,
+            "max": 9.38,
+            "p90": 9.38,
+            "p95": 9.38,
+            "p95_is_max": true,
+            "iqr": 0.006,
+            "ci95_low": 2.494,
+            "ci95_high": 9.38,
+            "mean": 4.791
+          },
+          "revert_wall_s": {
+            "n": 3,
+            "median": 9.348,
+            "min": 9.13,
+            "max": 9.636,
+            "p90": 9.636,
+            "p95": 9.636,
+            "p95_is_max": true,
+            "iqr": 0.218,
+            "ci95_low": 9.13,
+            "ci95_high": 9.636,
+            "mean": 9.371
+          },
+          "revert_tasks_median": 13.0,
+          "broken_compile_error": null,
+          "apply_runs": [
+            {
+              "rc": 0,
+              "wall_s": 15.468,
+              "cpu_user_s": 16.396,
+              "cpu_sys_s": 1.961,
+              "load_before": 4.36,
+              "load_after": 3.62,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "milestones": {
+                "t_cli_invocation": 0.29,
+                "t_resolve_pkg": 0.445,
+                "t_prebuild_pkg": 2.343,
+                "t_prepare_pkg": 3.786,
+                "t_build_request": 3.788,
+                "t_build_desc": 5.105,
+                "t_clang_stat_cache": 5.294,
+                "t_first_task": 5.231,
+                "t_first_error": null,
+                "t_timing_summary": 15.391,
+                "t_succeeded": 15.401
+              },
+              "phases": {
+                "cli_startup_s": 0.29,
+                "project_and_pkg_graph_s": 3.496,
+                "build_description_s": 1.445,
+                "task_execution_wall_s": 10.16,
+                "teardown_s": 0.078,
+                "clang_stat_cache_wall_s": 0.121
+              },
+              "pre_task_wall_s": 5.231,
+              "non_task_overhead_s": 6.088,
+              "summary_task_count": 24,
+              "summary_task_sum_s": 9.38,
+              "exec_task_count": 25,
+              "cache_hits": 0,
+              "cache_misses": 2,
+              "cacheable_total": 2,
+              "uncached_task_s": 3.151,
+              "swift_compile_queries": 1,
+              "compiled_swift_files_count": 1,
+              "compiled_swift_files_sample": [
+                "VideoPlayer.swift"
+              ],
+              "tasks_by_type": {
+                "SwiftEmitModule": {
+                  "count": 1,
+                  "seconds": 6.229
+                },
+                "SwiftDriver": {
+                  "count": 1,
+                  "seconds": 1.637
+                },
+                "SwiftCompile": {
+                  "count": 1,
+                  "seconds": 0.557
+                },
+                "PhaseScriptExecution": {
+                  "count": 4,
+                  "seconds": 0.409
+                },
+                "Ld": {
+                  "count": 2,
+                  "seconds": 0.336
+                },
+                "CopySwiftLibs": {
+                  "count": 1,
+                  "seconds": 0.09
+                },
+                "ExtractAppIntentsMetadata": {
+                  "count": 1,
+                  "seconds": 0.061
+                },
+                "ConstructStubExecutorLinkFileList": {
+                  "count": 1,
+                  "seconds": 0.028
+                },
+                "Copy": {
+                  "count": 11,
+                  "seconds": 0.02
+                },
+                "ProcessInfoPlistFile": {
+                  "count": 1,
+                  "seconds": 0.013
+                }
+              },
+              "discarded_contaminated_attempts": 0,
+              "discarded_durations_s": [],
+              "idle_waited_s": 43.85,
+              "idle_gate": {
+                "load_1m": 4.36,
+                "load_5m": 4.29,
+                "load_15m": 6.24,
+                "cpu_busy_pct": 0.62,
+                "thermal_nominal": true,
+                "thermal_speed_limit": null,
+                "waited_s": 43.85,
+                "competing_count": 0,
+                "top_foreign_procs": [
+                  {
+                    "pid": 171,
+                    "comm": "WindowServer",
+                    "cpu_pct": 1.2,
+                    "rss_mib": 73.0
+                  }
+                ],
+                "power_mode": {
+                  "low_power_mode": false
+                }
+              }
+            },
+            {
+              "rc": 0,
+              "wall_s": 9.153,
+              "cpu_user_s": 9.751,
+              "cpu_sys_s": 1.736,
+              "load_before": 2.94,
+              "load_after": 2.79,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "milestones": {
+                "t_cli_invocation": 0.289,
+                "t_resolve_pkg": 0.444,
+                "t_prebuild_pkg": 2.355,
+                "t_prepare_pkg": 3.791,
+                "t_build_request": 3.793,
+                "t_build_desc": 5.108,
+                "t_clang_stat_cache": 5.298,
+                "t_first_task": 5.235,
+                "t_first_error": null,
+                "t_timing_summary": 9.079,
+                "t_succeeded": 9.087
+              },
+              "phases": {
+                "cli_startup_s": 0.289,
+                "project_and_pkg_graph_s": 3.502,
+                "build_description_s": 1.444,
+                "task_execution_wall_s": 3.844,
+                "teardown_s": 0.074,
+                "clang_stat_cache_wall_s": 0.123
+              },
+              "pre_task_wall_s": 5.235,
+              "non_task_overhead_s": 6.653,
+              "summary_task_count": 13,
+              "summary_task_sum_s": 2.5,
+              "exec_task_count": 14,
+              "cache_hits": 2,
+              "cache_misses": 0,
+              "cacheable_total": 2,
+              "uncached_task_s": 2.494,
+              "swift_compile_queries": 1,
+              "compiled_swift_files_count": 1,
+              "compiled_swift_files_sample": [
+                "VideoPlayer.swift"
+              ],
+              "tasks_by_type": {
+                "SwiftDriver": {
+                  "count": 1,
+                  "seconds": 1.563
+                },
+                "PhaseScriptExecution": {
+                  "count": 4,
+                  "seconds": 0.409
+                },
+                "Ld": {
+                  "count": 2,
+                  "seconds": 0.338
+                },
+                "CopySwiftLibs": {
+                  "count": 1,
+                  "seconds": 0.09
+                },
+                "ExtractAppIntentsMetadata": {
+                  "count": 1,
+                  "seconds": 0.061
+                },
+                "ConstructStubExecutorLinkFileList": {
+                  "count": 1,
+                  "seconds": 0.028
+                },
+                "SwiftEmitModule": {
+                  "count": 1,
+                  "seconds": 0.006
+                },
+                "SwiftCompile": {
+                  "count": 1,
+                  "seconds": 0.003
+                },
+                "Copy": {
+                  "count": 1,
+                  "seconds": 0.002
+                }
+              },
+              "discarded_contaminated_attempts": 0,
+              "discarded_durations_s": [],
+              "idle_waited_s": 12.81,
+              "idle_gate": {
+                "load_1m": 2.94,
+                "load_5m": 3.89,
+                "load_15m": 5.96,
+                "cpu_busy_pct": 0.7,
+                "thermal_nominal": true,
+                "thermal_speed_limit": null,
+                "waited_s": 12.81,
+                "competing_count": 0,
+                "top_foreign_procs": [
+                  {
+                    "pid": 171,
+                    "comm": "WindowServer",
+                    "cpu_pct": 1.1,
+                    "rss_mib": 73.0
+                  },
+                  {
+                    "pid": 140,
+                    "comm": "opendirectoryd",
+                    "cpu_pct": 0.4,
+                    "rss_mib": 17.4
+                  },
+                  {
+                    "pid": 166,
+                    "comm": "notifyd",
+                    "cpu_pct": 0.2,
+                    "rss_mib": 3.6
+                  },
+                  {
+                    "pid": 1,
+                    "comm": "launchd",
+                    "cpu_pct": 0.2,
+                    "rss_mib": 23.6
+                  },
+                  {
+                    "pid": 177,
+                    "comm": "runningboardd",
+                    "cpu_pct": 0.1,
+                    "rss_mib": 17.3
+                  }
+                ],
+                "power_mode": {
+                  "low_power_mode": false
+                }
+              }
+            },
+            {
+              "rc": 0,
+              "wall_s": 9.136,
+              "cpu_user_s": 9.706,
+              "cpu_sys_s": 1.736,
+              "load_before": 1.95,
+              "load_after": 1.81,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "milestones": {
+                "t_cli_invocation": 0.292,
+                "t_resolve_pkg": 0.445,
+                "t_prebuild_pkg": 2.347,
+                "t_prepare_pkg": 3.781,
+                "t_build_request": 3.783,
+                "t_build_desc": 5.085,
+                "t_clang_stat_cache": 5.276,
+                "t_first_task": 5.212,
+                "t_first_error": null,
+                "t_timing_summary": 9.057,
+                "t_succeeded": 9.067
+              },
+              "phases": {
+                "cli_startup_s": 0.292,
+                "project_and_pkg_graph_s": 3.49,
+                "build_description_s": 1.431,
+                "task_execution_wall_s": 3.845,
+                "teardown_s": 0.079,
+                "clang_stat_cache_wall_s": 0.127
+              },
+              "pre_task_wall_s": 5.212,
+              "non_task_overhead_s": 6.642,
+              "summary_task_count": 13,
+              "summary_task_sum_s": 2.494,
+              "exec_task_count": 14,
+              "cache_hits": 2,
+              "cache_misses": 0,
+              "cacheable_total": 2,
+              "uncached_task_s": 2.491,
+              "swift_compile_queries": 1,
+              "compiled_swift_files_count": 1,
+              "compiled_swift_files_sample": [
+                "VideoPlayer.swift"
+              ],
+              "tasks_by_type": {
+                "SwiftDriver": {
+                  "count": 1,
+                  "seconds": 1.554
+                },
+                "PhaseScriptExecution": {
+                  "count": 4,
+                  "seconds": 0.41
+                },
+                "Ld": {
+                  "count": 2,
+                  "seconds": 0.34
+                },
+                "CopySwiftLibs": {
+                  "count": 1,
+                  "seconds": 0.09
+                },
+                "ExtractAppIntentsMetadata": {
+                  "count": 1,
+                  "seconds": 0.061
+                },
+                "ConstructStubExecutorLinkFileList": {
+                  "count": 1,
+                  "seconds": 0.028
+                },
+                "SwiftEmitModule": {
+                  "count": 1,
+                  "seconds": 0.006
+                },
+                "SwiftCompile": {
+                  "count": 1,
+                  "seconds": 0.003
+                },
+                "Copy": {
+                  "count": 1,
+                  "seconds": 0.002
+                }
+              },
+              "discarded_contaminated_attempts": 0,
+              "discarded_durations_s": [],
+              "idle_waited_s": 12.8,
+              "idle_gate": {
+                "load_1m": 1.95,
+                "load_5m": 3.46,
+                "load_15m": 5.67,
+                "cpu_busy_pct": 0.86,
+                "thermal_nominal": true,
+                "thermal_speed_limit": null,
+                "waited_s": 12.8,
+                "competing_count": 0,
+                "top_foreign_procs": [
+                  {
+                    "pid": 171,
+                    "comm": "WindowServer",
+                    "cpu_pct": 0.7,
+                    "rss_mib": 73.0
+                  },
+                  {
+                    "pid": 177,
+                    "comm": "runningboardd",
+                    "cpu_pct": 0.6,
+                    "rss_mib": 17.3
+                  },
+                  {
+                    "pid": 84103,
+                    "comm": "screensharingd",
+                    "cpu_pct": 0.3,
+                    "rss_mib": 6.5
+                  },
+                  {
+                    "pid": 114,
+                    "comm": "powerd",
+                    "cpu_pct": 0.2,
+                    "rss_mib": 5.7
+                  },
+                  {
+                    "pid": 135,
+                    "comm": "syslogd",
+                    "cpu_pct": 0.1,
+                    "rss_mib": 1.9
+                  }
+                ],
+                "power_mode": {
+                  "low_power_mode": false
+                }
+              }
+            }
+          ],
+          "revert_runs": [
+            {
+              "rc": 0,
+              "wall_s": 9.636,
+              "cpu_user_s": 10.204,
+              "cpu_sys_s": 1.762,
+              "load_before": 3.4,
+              "load_after": 3.03,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "milestones": {
+                "t_cli_invocation": 0.29,
+                "t_resolve_pkg": 0.445,
+                "t_prebuild_pkg": 2.344,
+                "t_prepare_pkg": 3.773,
+                "t_build_request": 3.775,
+                "t_build_desc": 5.08,
+                "t_clang_stat_cache": 5.27,
+                "t_first_task": 5.207,
+                "t_first_error": null,
+                "t_timing_summary": 9.562,
+                "t_succeeded": 9.572
+              },
+              "phases": {
+                "cli_startup_s": 0.29,
+                "project_and_pkg_graph_s": 3.482,
+                "build_description_s": 1.434,
+                "task_execution_wall_s": 4.355,
+                "teardown_s": 0.074,
+                "clang_stat_cache_wall_s": 0.112
+              },
+              "pre_task_wall_s": 5.207,
+              "non_task_overhead_s": 6.604,
+              "summary_task_count": 13,
+              "summary_task_sum_s": 3.032,
+              "exec_task_count": 14,
+              "cache_hits": 1,
+              "cache_misses": 1,
+              "cacheable_total": 2,
+              "uncached_task_s": 3.026,
+              "swift_compile_queries": 1,
+              "compiled_swift_files_count": 1,
+              "compiled_swift_files_sample": [
+                "VideoPlayer.swift"
+              ],
+              "tasks_by_type": {
+                "SwiftDriver": {
+                  "count": 1,
+                  "seconds": 1.548
+                },
+                "SwiftCompile": {
+                  "count": 1,
+                  "seconds": 0.545
+                },
+                "PhaseScriptExecution": {
+                  "count": 4,
+                  "seconds": 0.413
+                },
+                "Ld": {
+                  "count": 2,
+                  "seconds": 0.338
+                },
+                "CopySwiftLibs": {
+                  "count": 1,
+                  "seconds": 0.09
+                },
+                "ExtractAppIntentsMetadata": {
+                  "count": 1,
+                  "seconds": 0.062
+                },
+                "ConstructStubExecutorLinkFileList": {
+                  "count": 1,
+                  "seconds": 0.028
+                },
+                "SwiftEmitModule": {
+                  "count": 1,
+                  "seconds": 0.006
+                },
+                "Copy": {
+                  "count": 1,
+                  "seconds": 0.002
+                }
+              },
+              "discarded_contaminated_attempts": 0,
+              "discarded_durations_s": [],
+              "idle_waited_s": 10.72,
+              "idle_gate": {
+                "load_1m": 3.4,
+                "load_5m": 4.05,
+                "load_15m": 6.08,
+                "cpu_busy_pct": 3.03,
+                "thermal_nominal": true,
+                "thermal_speed_limit": null,
+                "waited_s": 10.72,
+                "competing_count": 0,
+                "top_foreign_procs": [
+                  {
+                    "pid": 1,
+                    "comm": "launchd",
+                    "cpu_pct": 11.2,
+                    "rss_mib": 23.7
+                  },
+                  {
+                    "pid": 171,
+                    "comm": "WindowServer",
+                    "cpu_pct": 1.5,
+                    "rss_mib": 73.0
+                  }
+                ],
+                "power_mode": {
+                  "low_power_mode": false
+                }
+              }
+            },
+            {
+              "rc": 0,
+              "wall_s": 9.348,
+              "cpu_user_s": 9.775,
+              "cpu_sys_s": 1.76,
+              "load_before": 2.34,
+              "load_after": 2.14,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "milestones": {
+                "t_cli_invocation": 0.293,
+                "t_resolve_pkg": 0.449,
+                "t_prebuild_pkg": 2.358,
+                "t_prepare_pkg": 3.798,
+                "t_build_request": 3.8,
+                "t_build_desc": 5.117,
+                "t_clang_stat_cache": 5.307,
+                "t_first_task": 5.243,
+                "t_first_error": null,
+                "t_timing_summary": 9.273,
+                "t_succeeded": 9.284
+              },
+              "phases": {
+                "cli_startup_s": 0.293,
+                "project_and_pkg_graph_s": 3.505,
+                "build_description_s": 1.446,
+                "task_execution_wall_s": 4.03,
+                "teardown_s": 0.074,
+                "clang_stat_cache_wall_s": 0.264
+              },
+              "pre_task_wall_s": 5.243,
+              "non_task_overhead_s": 6.85,
+              "summary_task_count": 13,
+              "summary_task_sum_s": 2.498,
+              "exec_task_count": 14,
+              "cache_hits": 2,
+              "cache_misses": 0,
+              "cacheable_total": 2,
+              "uncached_task_s": 2.492,
+              "swift_compile_queries": 1,
+              "compiled_swift_files_count": 1,
+              "compiled_swift_files_sample": [
+                "VideoPlayer.swift"
+              ],
+              "tasks_by_type": {
+                "SwiftDriver": {
+                  "count": 1,
+                  "seconds": 1.561
+                },
+                "PhaseScriptExecution": {
+                  "count": 4,
+                  "seconds": 0.411
+                },
+                "Ld": {
+                  "count": 2,
+                  "seconds": 0.336
+                },
+                "CopySwiftLibs": {
+                  "count": 1,
+                  "seconds": 0.091
+                },
+                "ExtractAppIntentsMetadata": {
+                  "count": 1,
+                  "seconds": 0.061
+                },
+                "ConstructStubExecutorLinkFileList": {
+                  "count": 1,
+                  "seconds": 0.028
+                },
+                "SwiftEmitModule": {
+                  "count": 1,
+                  "seconds": 0.006
+                },
+                "SwiftCompile": {
+                  "count": 1,
+                  "seconds": 0.003
+                },
+                "Copy": {
+                  "count": 1,
+                  "seconds": 0.001
+                }
+              },
+              "discarded_contaminated_attempts": 0,
+              "discarded_durations_s": [],
+              "idle_waited_s": 12.8,
+              "idle_gate": {
+                "load_1m": 2.34,
+                "load_5m": 3.66,
+                "load_15m": 5.81,
+                "cpu_busy_pct": 0.55,
+                "thermal_nominal": true,
+                "thermal_speed_limit": null,
+                "waited_s": 12.8,
+                "competing_count": 0,
+                "top_foreign_procs": [
+                  {
+                    "pid": 171,
+                    "comm": "WindowServer",
+                    "cpu_pct": 1.5,
+                    "rss_mib": 73.0
+                  }
+                ],
+                "power_mode": {
+                  "low_power_mode": false
+                }
+              }
+            },
+            {
+              "rc": 0,
+              "wall_s": 9.13,
+              "cpu_user_s": 9.752,
+              "cpu_sys_s": 1.737,
+              "load_before": 1.69,
+              "load_after": 1.59,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "milestones": {
+                "t_cli_invocation": 0.292,
+                "t_resolve_pkg": 0.447,
+                "t_prebuild_pkg": 2.349,
+                "t_prepare_pkg": 3.777,
+                "t_build_request": 3.779,
+                "t_build_desc": 5.09,
+                "t_clang_stat_cache": 5.279,
+                "t_first_task": 5.215,
+                "t_first_error": null,
+                "t_timing_summary": 9.056,
+                "t_succeeded": 9.064
+              },
+              "phases": {
+                "cli_startup_s": 0.292,
+                "project_and_pkg_graph_s": 3.485,
+                "build_description_s": 1.438,
+                "task_execution_wall_s": 3.841,
+                "teardown_s": 0.074,
+                "clang_stat_cache_wall_s": 0.115
+              },
+              "pre_task_wall_s": 5.215,
+              "non_task_overhead_s": 6.629,
+              "summary_task_count": 13,
+              "summary_task_sum_s": 2.501,
+              "exec_task_count": 14,
+              "cache_hits": 2,
+              "cache_misses": 0,
+              "cacheable_total": 2,
+              "uncached_task_s": 2.498,
+              "swift_compile_queries": 1,
+              "compiled_swift_files_count": 1,
+              "compiled_swift_files_sample": [
+                "VideoPlayer.swift"
+              ],
+              "tasks_by_type": {
+                "SwiftDriver": {
+                  "count": 1,
+                  "seconds": 1.562
+                },
+                "PhaseScriptExecution": {
+                  "count": 4,
+                  "seconds": 0.411
+                },
+                "Ld": {
+                  "count": 2,
+                  "seconds": 0.338
+                },
+                "CopySwiftLibs": {
+                  "count": 1,
+                  "seconds": 0.091
+                },
+                "ExtractAppIntentsMetadata": {
+                  "count": 1,
+                  "seconds": 0.061
+                },
+                "ConstructStubExecutorLinkFileList": {
+                  "count": 1,
+                  "seconds": 0.028
+                },
+                "SwiftEmitModule": {
+                  "count": 1,
+                  "seconds": 0.006
+                },
+                "SwiftCompile": {
+                  "count": 1,
+                  "seconds": 0.003
+                },
+                "Copy": {
+                  "count": 1,
+                  "seconds": 0.001
+                }
+              },
+              "discarded_contaminated_attempts": 0,
+              "discarded_durations_s": [],
+              "idle_waited_s": 12.79,
+              "idle_gate": {
+                "load_1m": 1.69,
+                "load_5m": 3.28,
+                "load_15m": 5.54,
+                "cpu_busy_pct": 0.78,
+                "thermal_nominal": true,
+                "thermal_speed_limit": null,
+                "waited_s": 12.79,
+                "competing_count": 0,
+                "top_foreign_procs": [
+                  {
+                    "pid": 171,
+                    "comm": "WindowServer",
+                    "cpu_pct": 0.9,
+                    "rss_mib": 73.0
+                  },
+                  {
+                    "pid": 415,
+                    "comm": "secd",
+                    "cpu_pct": 0.3,
+                    "rss_mib": 10.6
+                  },
+                  {
+                    "pid": 463,
+                    "comm": "WiFiAgent",
+                    "cpu_pct": 0.2,
+                    "rss_mib": 18.9
+                  }
+                ],
+                "power_mode": {
+                  "low_power_mode": false
+                }
+              }
+            }
+          ]
+        },
+        "xcloom_direct": {
+          "warm_base_s": 118.471,
+          "first_apply_wall_s": 73.777,
+          "repeat_apply_wall_s": {
+            "n": 2,
+            "median": 0.767,
+            "min": 0.739,
+            "max": 0.795,
+            "p90": 0.795,
+            "p95": 0.795,
+            "p95_is_max": true,
+            "iqr": 0.0,
+            "ci95_low": 0.739,
+            "ci95_high": 0.795,
+            "mean": 0.767
+          },
+          "apply_wall_s": {
+            "n": 3,
+            "median": 0.795,
+            "min": 0.739,
+            "max": 73.777,
+            "p90": 73.777,
+            "p95": 73.777,
+            "p95_is_max": true,
+            "iqr": 0.056,
+            "ci95_low": 0.739,
+            "ci95_high": 73.777,
+            "mean": 25.104
+          },
+          "revert_wall_s": {
+            "n": 3,
+            "median": 0.733,
+            "min": 0.733,
+            "max": 0.821,
+            "p90": 0.821,
+            "p95": 0.821,
+            "p95_is_max": true,
+            "iqr": 0.0,
+            "ci95_low": 0.733,
+            "ci95_high": 0.821,
+            "mean": 0.762
+          },
+          "broken_compile_error": null,
+          "apply_runs": [
+            {
+              "rc": 0,
+              "wall_s": 73.777,
+              "cpu_user_s": 112.134,
+              "cpu_sys_s": 5.567,
+              "load_before": 2.24,
+              "load_after": 2.07,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "status": "succeeded",
+              "ok": true,
+              "engine": "direct",
+              "engine_fallback_reason": null,
+              "configuration": "Debug",
+              "platform": "ios-simulator",
+              "bundle_id": "org.jellyfin.swiftfin",
+              "app_rel_path": "direct-build/Products/Debug-iphonesimulator/Swiftfin.app",
+              "app_under_dd": true,
+              "cache_hits": 75,
+              "cache_misses": 2,
+              "cas_hits": 75,
+              "cas_misses": 2,
+              "compiled_swift_targets": 1,
+              "cached_swift_targets": 0,
+              "compiled_spm_targets": 0,
+              "cached_spm_targets": 74,
+              "compiled_actool_catalogs": 0,
+              "cached_actool_catalogs": 1,
+              "delegated_targets": [],
+              "fallbacks": [],
+              "always_run_scripts": {
+                "count": 4,
+                "names": [
+                  "Generate Strings",
+                  "Run SwiftFormat",
+                  "Run SwiftLint",
+                  "Write Git Branch"
+                ],
+                "phases": [
+                  {
+                    "duration_ms": 162,
+                    "memo_hit": false,
+                    "name": "Generate Strings",
+                    "stage": "pre_compile",
+                    "target": "Swiftfin iOS"
+                  },
+                  {
+                    "duration_ms": 17,
+                    "memo_hit": false,
+                    "name": "Run SwiftFormat",
+                    "stage": "pre_compile",
+                    "target": "Swiftfin iOS"
+                  },
+                  {
+                    "duration_ms": 16,
+                    "memo_hit": false,
+                    "name": "Run SwiftLint",
+                    "stage": "pre_compile",
+                    "target": "Swiftfin iOS"
+                  },
+                  {
+                    "duration_ms": 22,
+                    "memo_hit": false,
+                    "name": "Write Git Branch",
+                    "stage": "post_link",
+                    "target": "Swiftfin iOS"
+                  }
+                ],
+                "total_ms": 217
+              },
+              "receipt_skip_reason": null,
+              "phase_timings_ms": {
+                "assets_ms": 21,
+                "bundle_sign_ms": 69,
+                "cli_init_ms": 1.74,
+                "compile_ms": 72615,
+                "dsym_ms": 0,
+                "finalize_ms": 7,
+                "link_ms": 326,
+                "pipeline_ms": 9,
+                "plan_ms": 108,
+                "process_total_ms": 73765.86,
+                "receipt_ms": 114,
+                "scripts_ms": 346,
+                "spm_ms": 118,
+                "tokio_init_ms": 0.11,
+                "unattributed_ms": 7
+              },
+              "dd_mib": 1082.43,
+              "xcloom_processes_after_exit": 0,
+              "stderr_tail": ""
+            },
+            {
+              "rc": 0,
+              "wall_s": 0.795,
+              "cpu_user_s": 0.696,
+              "cpu_sys_s": 1.368,
+              "load_before": 1.64,
+              "load_after": 1.64,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "status": "succeeded",
+              "ok": true,
+              "engine": "direct",
+              "engine_fallback_reason": null,
+              "configuration": "Debug",
+              "platform": "ios-simulator",
+              "bundle_id": "org.jellyfin.swiftfin",
+              "app_rel_path": "direct-build/Products/Debug-iphonesimulator/Swiftfin.app",
+              "app_under_dd": true,
+              "cache_hits": 77,
+              "cache_misses": 0,
+              "cas_hits": 77,
+              "cas_misses": 0,
+              "compiled_swift_targets": 0,
+              "cached_swift_targets": 1,
+              "compiled_spm_targets": 0,
+              "cached_spm_targets": 74,
+              "compiled_actool_catalogs": 0,
+              "cached_actool_catalogs": 1,
+              "delegated_targets": [],
+              "fallbacks": [],
+              "always_run_scripts": {
+                "count": 4,
+                "names": [
+                  "Generate Strings",
+                  "Run SwiftFormat",
+                  "Run SwiftLint",
+                  "Write Git Branch"
+                ],
+                "phases": [
+                  {
+                    "duration_ms": 22,
+                    "memo_hit": true,
+                    "name": "Generate Strings",
+                    "stage": "pre_compile",
+                    "target": "Swiftfin iOS"
+                  },
+                  {
+                    "duration_ms": 0,
+                    "memo_hit": true,
+                    "name": "Run SwiftFormat",
+                    "stage": "pre_compile",
+                    "target": "Swiftfin iOS"
+                  },
+                  {
+                    "duration_ms": 0,
+                    "memo_hit": true,
+                    "name": "Run SwiftLint",
+                    "stage": "pre_compile",
+                    "target": "Swiftfin iOS"
+                  },
+                  {
+                    "duration_ms": 21,
+                    "memo_hit": false,
+                    "name": "Write Git Branch",
+                    "stage": "post_link",
+                    "target": "Swiftfin iOS"
+                  }
+                ],
+                "total_ms": 43
+              },
+              "receipt_skip_reason": null,
+              "phase_timings_ms": {
+                "assets_ms": 20,
+                "bundle_sign_ms": 77,
+                "cli_init_ms": 1.74,
+                "compile_ms": 66,
+                "dsym_ms": 0,
+                "finalize_ms": 7,
+                "link_ms": 134,
+                "pipeline_ms": 9,
+                "plan_ms": 102,
+                "process_total_ms": 783.44,
+                "receipt_ms": 112,
+                "scripts_ms": 104,
+                "spm_ms": 118,
+                "tokio_init_ms": 0.11,
+                "unattributed_ms": 6
+              },
+              "dd_mib": 964.41,
+              "xcloom_processes_after_exit": 0,
+              "stderr_tail": ""
+            },
+            {
+              "rc": 0,
+              "wall_s": 0.739,
+              "cpu_user_s": 0.661,
+              "cpu_sys_s": 1.372,
+              "load_before": 1.49,
+              "load_after": 1.49,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "status": "succeeded",
+              "ok": true,
+              "engine": "direct",
+              "engine_fallback_reason": null,
+              "configuration": "Debug",
+              "platform": "ios-simulator",
+              "bundle_id": "org.jellyfin.swiftfin",
+              "app_rel_path": "direct-build/Products/Debug-iphonesimulator/Swiftfin.app",
+              "app_under_dd": true,
+              "cache_hits": 77,
+              "cache_misses": 0,
+              "cas_hits": 77,
+              "cas_misses": 0,
+              "compiled_swift_targets": 0,
+              "cached_swift_targets": 1,
+              "compiled_spm_targets": 0,
+              "cached_spm_targets": 74,
+              "compiled_actool_catalogs": 0,
+              "cached_actool_catalogs": 1,
+              "delegated_targets": [],
+              "fallbacks": [],
+              "always_run_scripts": {
+                "count": 4,
+                "names": [
+                  "Generate Strings",
+                  "Run SwiftFormat",
+                  "Run SwiftLint",
+                  "Write Git Branch"
+                ],
+                "phases": [
+                  {
+                    "duration_ms": 23,
+                    "memo_hit": true,
+                    "name": "Generate Strings",
+                    "stage": "pre_compile",
+                    "target": "Swiftfin iOS"
+                  },
+                  {
+                    "duration_ms": 0,
+                    "memo_hit": true,
+                    "name": "Run SwiftFormat",
+                    "stage": "pre_compile",
+                    "target": "Swiftfin iOS"
+                  },
+                  {
+                    "duration_ms": 0,
+                    "memo_hit": true,
+                    "name": "Run SwiftLint",
+                    "stage": "pre_compile",
+                    "target": "Swiftfin iOS"
+                  },
+                  {
+                    "duration_ms": 22,
+                    "memo_hit": false,
+                    "name": "Write Git Branch",
+                    "stage": "post_link",
+                    "target": "Swiftfin iOS"
+                  }
+                ],
+                "total_ms": 45
+              },
+              "receipt_skip_reason": null,
+              "phase_timings_ms": {
+                "assets_ms": 19,
+                "bundle_sign_ms": 74,
+                "cli_init_ms": 1.7,
+                "compile_ms": 66,
+                "dsym_ms": 0,
+                "finalize_ms": 7,
+                "link_ms": 77,
+                "pipeline_ms": 8,
+                "plan_ms": 104,
+                "process_total_ms": 727.43,
+                "receipt_ms": 112,
+                "scripts_ms": 108,
+                "spm_ms": 118,
+                "tokio_init_ms": 0.11,
+                "unattributed_ms": 7
+              },
+              "dd_mib": 964.41,
+              "xcloom_processes_after_exit": 0,
+              "stderr_tail": ""
+            }
+          ],
+          "revert_runs": [
+            {
+              "rc": 0,
+              "wall_s": 0.821,
+              "cpu_user_s": 0.701,
+              "cpu_sys_s": 1.402,
+              "load_before": 1.75,
+              "load_after": 1.75,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "status": "succeeded",
+              "ok": true,
+              "engine": "direct",
+              "engine_fallback_reason": null,
+              "configuration": "Debug",
+              "platform": "ios-simulator",
+              "bundle_id": "org.jellyfin.swiftfin",
+              "app_rel_path": "direct-build/Products/Debug-iphonesimulator/Swiftfin.app",
+              "app_under_dd": true,
+              "cache_hits": 77,
+              "cache_misses": 0,
+              "cas_hits": 77,
+              "cas_misses": 0,
+              "compiled_swift_targets": 0,
+              "cached_swift_targets": 1,
+              "compiled_spm_targets": 0,
+              "cached_spm_targets": 74,
+              "compiled_actool_catalogs": 0,
+              "cached_actool_catalogs": 1,
+              "delegated_targets": [],
+              "fallbacks": [],
+              "always_run_scripts": {
+                "count": 4,
+                "names": [
+                  "Generate Strings",
+                  "Run SwiftFormat",
+                  "Run SwiftLint",
+                  "Write Git Branch"
+                ],
+                "phases": [
+                  {
+                    "duration_ms": 24,
+                    "memo_hit": true,
+                    "name": "Generate Strings",
+                    "stage": "pre_compile",
+                    "target": "Swiftfin iOS"
+                  },
+                  {
+                    "duration_ms": 0,
+                    "memo_hit": true,
+                    "name": "Run SwiftFormat",
+                    "stage": "pre_compile",
+                    "target": "Swiftfin iOS"
+                  },
+                  {
+                    "duration_ms": 0,
+                    "memo_hit": true,
+                    "name": "Run SwiftLint",
+                    "stage": "pre_compile",
+                    "target": "Swiftfin iOS"
+                  },
+                  {
+                    "duration_ms": 22,
+                    "memo_hit": false,
+                    "name": "Write Git Branch",
+                    "stage": "post_link",
+                    "target": "Swiftfin iOS"
+                  }
+                ],
+                "total_ms": 46
+              },
+              "receipt_skip_reason": null,
+              "phase_timings_ms": {
+                "assets_ms": 19,
+                "bundle_sign_ms": 72,
+                "cli_init_ms": 1.64,
+                "compile_ms": 90,
+                "dsym_ms": 0,
+                "finalize_ms": 7,
+                "link_ms": 133,
+                "pipeline_ms": 9,
+                "plan_ms": 102,
+                "process_total_ms": 809.29,
+                "receipt_ms": 113,
+                "scripts_ms": 108,
+                "spm_ms": 117,
+                "tokio_init_ms": 0.11,
+                "unattributed_ms": 8
+              },
+              "dd_mib": 964.41,
+              "xcloom_processes_after_exit": 0,
+              "stderr_tail": ""
+            },
+            {
+              "rc": 0,
+              "wall_s": 0.733,
+              "cpu_user_s": 0.659,
+              "cpu_sys_s": 1.377,
+              "load_before": 1.63,
+              "load_after": 1.63,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "status": "succeeded",
+              "ok": true,
+              "engine": "direct",
+              "engine_fallback_reason": null,
+              "configuration": "Debug",
+              "platform": "ios-simulator",
+              "bundle_id": "org.jellyfin.swiftfin",
+              "app_rel_path": "direct-build/Products/Debug-iphonesimulator/Swiftfin.app",
+              "app_under_dd": true,
+              "cache_hits": 77,
+              "cache_misses": 0,
+              "cas_hits": 77,
+              "cas_misses": 0,
+              "compiled_swift_targets": 0,
+              "cached_swift_targets": 1,
+              "compiled_spm_targets": 0,
+              "cached_spm_targets": 74,
+              "compiled_actool_catalogs": 0,
+              "cached_actool_catalogs": 1,
+              "delegated_targets": [],
+              "fallbacks": [],
+              "always_run_scripts": {
+                "count": 4,
+                "names": [
+                  "Generate Strings",
+                  "Run SwiftFormat",
+                  "Run SwiftLint",
+                  "Write Git Branch"
+                ],
+                "phases": [
+                  {
+                    "duration_ms": 21,
+                    "memo_hit": true,
+                    "name": "Generate Strings",
+                    "stage": "pre_compile",
+                    "target": "Swiftfin iOS"
+                  },
+                  {
+                    "duration_ms": 1,
+                    "memo_hit": true,
+                    "name": "Run SwiftFormat",
+                    "stage": "pre_compile",
+                    "target": "Swiftfin iOS"
+                  },
+                  {
+                    "duration_ms": 0,
+                    "memo_hit": true,
+                    "name": "Run SwiftLint",
+                    "stage": "pre_compile",
+                    "target": "Swiftfin iOS"
+                  },
+                  {
+                    "duration_ms": 21,
+                    "memo_hit": false,
+                    "name": "Write Git Branch",
+                    "stage": "post_link",
+                    "target": "Swiftfin iOS"
+                  }
+                ],
+                "total_ms": 43
+              },
+              "receipt_skip_reason": null,
+              "phase_timings_ms": {
+                "assets_ms": 20,
+                "bundle_sign_ms": 67,
+                "cli_init_ms": 1.74,
+                "compile_ms": 67,
+                "dsym_ms": 0,
+                "finalize_ms": 7,
+                "link_ms": 75,
+                "pipeline_ms": 9,
+                "plan_ms": 106,
+                "process_total_ms": 721.21,
+                "receipt_ms": 112,
+                "scripts_ms": 104,
+                "spm_ms": 119,
+                "tokio_init_ms": 0.11,
+                "unattributed_ms": 6
+              },
+              "dd_mib": 964.41,
+              "xcloom_processes_after_exit": 0,
+              "stderr_tail": ""
+            },
+            {
+              "rc": 0,
+              "wall_s": 0.733,
+              "cpu_user_s": 0.661,
+              "cpu_sys_s": 1.391,
+              "load_before": 1.41,
+              "load_after": 1.38,
+              "contaminated": false,
+              "foreign_builds_seen": [],
+              "status": "succeeded",
+              "ok": true,
+              "engine": "direct",
+              "engine_fallback_reason": null,
+              "configuration": "Debug",
+              "platform": "ios-simulator",
+              "bundle_id": "org.jellyfin.swiftfin",
+              "app_rel_path": "direct-build/Products/Debug-iphonesimulator/Swiftfin.app",
+              "app_under_dd": true,
+              "cache_hits": 77,
+              "cache_misses": 0,
+              "cas_hits": 77,
+              "cas_misses": 0,
+              "compiled_swift_targets": 0,
+              "cached_swift_targets": 1,
+              "compiled_spm_targets": 0,
+              "cached_spm_targets": 74,
+              "compiled_actool_catalogs": 0,
+              "cached_actool_catalogs": 1,
+              "delegated_targets": [],
+              "fallbacks": [],
+              "always_run_scripts": {
+                "count": 4,
+                "names": [
+                  "Generate Strings",
+                  "Run SwiftFormat",
+                  "Run SwiftLint",
+                  "Write Git Branch"
+                ],
+                "phases": [
+                  {
+                    "duration_ms": 23,
+                    "memo_hit": true,
+                    "name": "Generate Strings",
+                    "stage": "pre_compile",
+                    "target": "Swiftfin iOS"
+                  },
+                  {
+                    "duration_ms": 0,
+                    "memo_hit": true,
+                    "name": "Run SwiftFormat",
+                    "stage": "pre_compile",
+                    "target": "Swiftfin iOS"
+                  },
+                  {
+                    "duration_ms": 0,
+                    "memo_hit": true,
+                    "name": "Run SwiftLint",
+                    "stage": "pre_compile",
+                    "target": "Swiftfin iOS"
+                  },
+                  {
+                    "duration_ms": 22,
+                    "memo_hit": false,
+                    "name": "Write Git Branch",
+                    "stage": "post_link",
+                    "target": "Swiftfin iOS"
+                  }
+                ],
+                "total_ms": 45
+              },
+              "receipt_skip_reason": null,
+              "phase_timings_ms": {
+                "assets_ms": 20,
+                "bundle_sign_ms": 67,
+                "cli_init_ms": 1.75,
+                "compile_ms": 66,
+                "dsym_ms": 0,
+                "finalize_ms": 7,
+                "link_ms": 75,
+                "pipeline_ms": 9,
+                "plan_ms": 104,
+                "process_total_ms": 721.3,
+                "receipt_ms": 112,
+                "scripts_ms": 107,
+                "spm_ms": 118,
+                "tokio_init_ms": 0.12,
+                "unattributed_ms": 7
+              },
+              "dd_mib": 964.41,
+              "xcloom_processes_after_exit": 0,
+              "stderr_tail": ""
+            }
+          ]
+        }
+      }
+    },
+    "netnewswire_pr5588_parser_and_test": {
+      "pr": {
+        "id": "netnewswire_pr5588_parser_and_test",
+        "preset": "netnewswire",
+        "repo": "https://github.com/Ranchero-Software/NetNewsWire",
+        "pr_number": 5588,
+        "title": "Fix pubDate strings that parsed as January 1970",
+        "category": "shared_module_and_unit_test",
+        "base_sha": "b5f17b40a5c3dfa9bdbd3e107caa9ea33964427f",
+        "merge_sha": "c51c13a3d48307b6b7dbfedcdb6471e70c4a12f8",
+        "use_github_patch": true,
+        "broken_paths": null,
+        "measure_roundtrip": true
+      },
+      "error": "PR netnewswire_pr5588_parser_and_test base_sha mismatch: pinned base_sha=b5f17b40a5c3dfa9bdbd3e107caa9ea33964427f != merge^1=63986f5c024a44a61b298213a9a9a28a0eba7a1f"
+    },
+    "netnewswire_pr5556_storyboard_delete": {
+      "pr": {
+        "id": "netnewswire_pr5556_storyboard_delete",
+        "preset": "netnewswire",
+        "repo": "https://github.com/Ranchero-Software/NetNewsWire",
+        "pr_number": 5556,
+        "title": "Use the system find bar for Find in Article on iOS",
+        "category": "multi_file_storyboard_js_delete",
+        "base_sha": "ec4fc13da53df54a2983f1e8d1e4985be7f36109",
+        "merge_sha": "63edb5cbc538c511f1ba410e47b227d1558d7543",
+        "use_github_patch": true,
+        "broken_paths": null,
+        "measure_roundtrip": true
+      },
+      "error": "PR netnewswire_pr5556_storyboard_delete base_sha mismatch: pinned base_sha=ec4fc13da53df54a2983f1e8d1e4985be7f36109 != merge^1=80075d1dc37fb3dffdbd53959a109ce6466adee9"
+    }
+  }
+}

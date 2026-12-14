@@ -1,0 +1,68 @@
+{
+  "food-truck": {
+    "repo": "https://github.com/apple/sample-food-truck",
+    "commit": "3954a769e99f3cc53297d94f2b960ceb2665b3d6",
+    "local_dir": "apple-food-truck",
+    "container_kind": "project",
+    "container_path": "Food Truck.xcodeproj",
+    "scheme": "Food Truck",
+    "edit_file": "App/Orders/OrderRow.swift",
+    "has_remote_spm": false,
+    "prep_cmd": null
+  },
+  "icecubes": {
+    "repo": "https://github.com/Dimillian/IceCubesApp",
+    "commit": "98098b9c4b5928f89f338203193c2bf40ab7f38c",
+    "local_dir": "icecubes",
+    "container_kind": "project",
+    "container_path": "IceCubesApp.xcodeproj",
+    "scheme": "IceCubesApp",
+    "edit_file": "IceCubesApp/App/Main/IceCubesApp.swift",
+    "has_remote_spm": true,
+    "prep_cmd": "cp IceCubesApp.xcconfig.template IceCubesApp.xcconfig"
+  },
+  "netnewswire": {
+    "repo": "https://github.com/Ranchero-Software/NetNewsWire",
+    "commit": "cf07204cce7f1c5371140eb314a01bec6b840965",
+    "local_dir": "netnewswire",
+    "container_kind": "project",
+    "container_path": "NetNewsWire.xcodeproj",
+    "scheme": "NetNewsWire-iOS",
+    "edit_file": "iOS/AppDelegate.swift",
+    "has_remote_spm": true,
+    "prep_cmd": "PROJECT_DIR=\"$PWD\" ./buildscripts/updateSecrets.sh"
+  },
+  "swiftfin": {
+    "repo": "https://github.com/jellyfin/Swiftfin",
+    "commit": "5d48ca973c9e4891a416096c72b06a01dc6f3078",
+    "local_dir": "swiftfin",
+    "container_kind": "project",
+    "container_path": "Swiftfin.xcodeproj",
+    "scheme": "Swiftfin",
+    "edit_file": "Swiftfin/App/SwiftfinApp.swift",
+    "has_remote_spm": true,
+    "prep_cmd": null
+  },
+  "signal-ios": {
+    "repo": "https://github.com/signalapp/Signal-iOS",
+    "commit": "a690a26d2cfe1bc15f99d73d2ef2054d41ba5e45",
+    "local_dir": "signal-ios",
+    "container_kind": "workspace",
+    "container_path": "Signal.xcworkspace",
+    "scheme": "Signal",
+    "edit_file": "Signal/Calls/CallStrings.swift",
+    "has_remote_spm": true,
+    "prep_cmd": null
+  },
+  "wikipedia-ios": {
+    "repo": "https://github.com/wikimedia/wikipedia-ios",
+    "commit": "11a763dea0c88c140ff8888772aa87ce6fa00c40",
+    "local_dir": "wikipedia-ios",
+    "container_kind": "project",
+    "container_path": "Wikipedia.xcodeproj",
+    "scheme": "Wikipedia",
+    "edit_file": "Wikipedia/Code/AppDelegate.swift",
+    "has_remote_spm": true,
+    "prep_cmd": "bash scripts/setup_bundle_id ci"
+  }
+}

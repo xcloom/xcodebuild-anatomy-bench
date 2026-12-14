@@ -1,0 +1,95 @@
+[
+  {
+    "id": "icecubes_pr2508_ui_view",
+    "preset": "icecubes",
+    "repo": "https://github.com/Dimillian/IceCubesApp",
+    "pr_number": 2508,
+    "title": "Fix configured tab order in compact layouts",
+    "category": "app_ui_single_file",
+    "base_sha": "2ad6e689125801abeb7e356360785c08a4864982",
+    "merge_sha": "26a86b6e2b8491f4aabe97246bd8ad33f8b167c9",
+    "use_github_patch": true,
+    "broken_paths": null,
+    "measure_roundtrip": true
+  },
+  {
+    "id": "icecubes_pr2503_xcstrings",
+    "preset": "icecubes",
+    "repo": "https://github.com/Dimillian/IceCubesApp",
+    "pr_number": 2503,
+    "title": "Fix two translations that lost their %@ placeholder (pl, ca)",
+    "category": "localization_xcstrings_only",
+    "base_sha": "5b52eb97f5b3994dc85fedbf8bdb187a8cefb6a6",
+    "merge_sha": "6d6b954f83c6c6d3555a437125ecbd8e17ea6baa",
+    "use_github_patch": true,
+    "broken_paths": null,
+    "measure_roundtrip": true
+  },
+  {
+    "id": "icecubes_pr2514_cross_pkg_test",
+    "preset": "icecubes",
+    "repo": "https://github.com/Dimillian/IceCubesApp",
+    "pr_number": 2514,
+    "title": "Use the next-page cursor for blocked and muted accounts",
+    "category": "cross_spm_package_and_test",
+    "base_sha": "f2ec6c1ce533d43647a1e559a40cc29f721be422",
+    "merge_sha": "ddadbfc8da3af1e83f0be35b090c870fa64daf5c",
+    "use_github_patch": true,
+    "broken_paths": null,
+    "measure_roundtrip": true
+  },
+  {
+    "id": "icecubes_pr2494_4mod_public_model",
+    "preset": "icecubes",
+    "repo": "https://github.com/Dimillian/IceCubesApp",
+    "pr_number": 2494,
+    "title": "Add Collections notification support",
+    "category": "4_module_public_model_feature",
+    "base_sha": "b558bd09f6905c9a6f734a462a70f738a6388436",
+    "merge_sha": "cb4ca9164f482b1b24b03bb927da135dfdcf46b2",
+    "use_github_patch": true,
+    "broken_paths": [
+      "Packages/Models"
+    ],
+    "measure_roundtrip": true
+  },
+  {
+    "id": "swiftfin_pr2506_ui_1line",
+    "preset": "swiftfin",
+    "repo": "https://github.com/jellyfin/Swiftfin",
+    "pr_number": 2506,
+    "title": "Show iPad status bar when controls are visible",
+    "category": "app_ui_1line_real_pr",
+    "base_sha": "8fa2e2fd2938cb4377c9b73cc08d61e054f625ef",
+    "merge_sha": "3cd741ce8c27d625f83554fcd7dcd59c27f8cb44",
+    "use_github_patch": true,
+    "broken_paths": null,
+    "measure_roundtrip": true
+  },
+  {
+    "id": "netnewswire_pr5588_parser_and_test",
+    "preset": "netnewswire",
+    "repo": "https://github.com/Ranchero-Software/NetNewsWire",
+    "pr_number": 5588,
+    "title": "Fix pubDate strings that parsed as January 1970",
+    "category": "shared_module_and_unit_test",
+    "base_sha": "63986f5c024a44a61b298213a9a9a28a0eba7a1f",
+    "merge_sha": "c51c13a3d48307b6b7dbfedcdb6471e70c4a12f8",
+    "use_github_patch": true,
+    "broken_paths": null,
+    "measure_roundtrip": true
+  },
+  {
+    "id": "netnewswire_pr5556_storyboard_delete",
+    "preset": "netnewswire",
+    "repo": "https://github.com/Ranchero-Software/NetNewsWire",
+    "pr_number": 5556,
+    "title": "Use the system find bar for Find in Article on iOS",
+    "category": "multi_file_storyboard_js_delete",
+    "base_sha": "80075d1dc37fb3dffdbd53959a109ce6466adee9",
+    "merge_sha": "63edb5cbc538c511f1ba410e47b227d1558d7543",
+    "use_github_patch": true,
+    "broken_paths": null,
+    "measure_roundtrip": true
+  }
+]
