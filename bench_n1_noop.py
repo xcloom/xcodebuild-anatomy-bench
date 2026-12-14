@@ -380,6 +380,11 @@ def main() -> None:
             )
             handoff_path_runs.append(res)
 
+        if args.handoff_rounds % 2 == 1:
+            # Restore DerivedData back to baseline env_a so round 1 of handoff_env_runs
+            # measures AGENT_SESSION_ID in isolation rather than reverting PATH simultaneously.
+            run_xcodebuild_timed(cmd, wt, env_a, monitor_foreign=False)
+
         handoff_env_runs: list[dict[str, Any]] = []
         for r in range(1, args.handoff_rounds + 1):
             run_env = env_var_only if r % 2 == 1 else env_a
